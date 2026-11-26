@@ -75,6 +75,25 @@
         ],
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/catchup.png"
       }
+    },
+    {
+      "id": "hush",
+      "releasesRepo": "ShadowHexYT/Hush-releases",
+      "category": "Mods & Tools",
+      "manifest": {
+        "schema": 1,
+        "id": "hush",
+        "name": "Hush",
+        "type": "app",
+        "description": "A Spicetify mod for Spotify: listening stats, levels and achievements, layouts and themes, smart song lists, built-in lyrics, loops and true shuffle, playlist banners. One click puts stock Spotify back.",
+        "author": "Hunter",
+        "asset": "_x64-setup.exe",
+        "installArgs": [
+          "/S"
+        ],
+        "detectName": "Hush Manager",
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/hush.png"
+      }
     }
   ]
 }
