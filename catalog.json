@@ -97,7 +97,7 @@
     },
     {
       "id": "filmboy",
-      "releasesRepo": "ShadowHexYT/FilmBoy",
+      "releasesRepo": "ShadowHexYT/FilmBoy-releases",
       "category": "Movies & TV",
       "manifest": {
         "schema": 1,
