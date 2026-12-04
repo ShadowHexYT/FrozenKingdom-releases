@@ -94,6 +94,20 @@
         "detectName": "Hush Manager",
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/hush.png"
       }
+    },
+    {
+      "id": "filmboy",
+      "releasesRepo": "ShadowHexYT/FilmBoy",
+      "category": "Movies & TV",
+      "manifest": {
+        "schema": 1,
+        "id": "filmboy",
+        "name": "Film Boy",
+        "type": "website",
+        "description": "Shared movie and show watch list for the crew: ratings, trailers, Pick tonight.",
+        "author": "Hunter",
+        "url": "https://clawbox.taile19f8c.ts.net:8446"
+      }
     }
   ]
 }
