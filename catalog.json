@@ -113,6 +113,11 @@
       "id": "onhand",
       "releasesRepo": "ShadowHexYT/OnHand-releases",
       "category": "WoW Addons"
+    },
+    {
+      "id": "askaguard",
+      "releasesRepo": "ShadowHexYT/AskAGuard-releases",
+      "category": "WoW Addons"
     }
   ]
 }
