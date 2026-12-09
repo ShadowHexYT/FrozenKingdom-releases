@@ -108,6 +108,11 @@
         "author": "Hunter",
         "url": "https://clawbox.taile19f8c.ts.net:8446"
       }
+    },
+    {
+      "id": "onhand",
+      "releasesRepo": "ShadowHexYT/OnHand-releases",
+      "category": "WoW Addons"
     }
   ]
 }
