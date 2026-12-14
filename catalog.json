@@ -19,7 +19,7 @@
     {
       "id": "refract",
       "releasesRepo": "ShadowHexYT/Refract-releases",
-      "category": "Streaming",
+      "category": "Apps",
       "manifest": {
         "schema": 1,
         "id": "refract",
@@ -56,7 +56,7 @@
     {
       "id": "catchup",
       "releasesRepo": "ShadowHexYT/CatchUp-releases",
-      "category": "K-pop",
+      "category": "Apps",
       "manifest": {
         "schema": 1,
         "id": "catchup",
@@ -79,7 +79,7 @@
     {
       "id": "hush",
       "releasesRepo": "ShadowHexYT/Hush-releases",
-      "category": "Mods & Tools",
+      "category": "Apps",
       "manifest": {
         "schema": 1,
         "id": "hush",
@@ -98,7 +98,7 @@
     {
       "id": "filmboy",
       "releasesRepo": "ShadowHexYT/FilmBoy-releases",
-      "category": "Movies & TV",
+      "category": "Apps",
       "manifest": {
         "schema": 1,
         "id": "filmboy",
@@ -122,7 +122,7 @@
     {
       "id": "flipside",
       "releasesRepo": "ShadowHexYT/Flipside-releases",
-      "category": "Phone apps",
+      "category": "Apps",
       "manifest": {
         "schema": 1,
         "id": "flipside",
@@ -131,6 +131,29 @@
         "description": "A two-sided contact card (Personal / Work) you share by tapping phones. Android APK and iPhone coming soon.",
         "author": "Hunter",
         "url": "https://github.com/ShadowHexYT/Flipside-releases/releases"
+      }
+    },
+    {
+      "id": "readout",
+      "releasesRepo": "ShadowHexYT/Readout-releases",
+      "category": "Apps",
+      "manifest": {
+        "schema": 1,
+        "id": "readout",
+        "name": "Readout",
+        "type": "app",
+        "author": "Hunter",
+        "description": "Reads any part of your screen out loud: game dialogue, subtitles, menus, with big captions and a voice per character. Live translate turns Korean, Japanese and other streams into English voice and captions.",
+        "asset": "_x64-setup.exe",
+        "installArgs": [
+          "/S"
+        ],
+        "detectName": "Readout",
+        "tags": [
+          "Accessibility",
+          "Translate"
+        ],
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/readout.png"
       }
     }
   ]
