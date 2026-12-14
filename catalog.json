@@ -118,6 +118,20 @@
       "id": "askaguard",
       "releasesRepo": "ShadowHexYT/AskAGuard-releases",
       "category": "WoW Addons"
+    },
+    {
+      "id": "flipside",
+      "releasesRepo": "ShadowHexYT/Flipside",
+      "category": "Phone apps",
+      "manifest": {
+        "schema": 1,
+        "id": "flipside",
+        "name": "Flipside",
+        "type": "website",
+        "description": "A two-sided contact card (Personal / Work) you share by tapping phones. Android APK and iPhone coming soon.",
+        "author": "Hunter",
+        "url": "https://github.com/ShadowHexYT/Flipside-releases/releases"
+      }
     }
   ]
 }
