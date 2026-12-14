@@ -121,7 +121,7 @@
     },
     {
       "id": "flipside",
-      "releasesRepo": "ShadowHexYT/Flipside",
+      "releasesRepo": "ShadowHexYT/Flipside-releases",
       "category": "Phone apps",
       "manifest": {
         "schema": 1,
