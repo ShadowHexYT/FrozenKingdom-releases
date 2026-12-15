@@ -201,6 +201,29 @@
         ],
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/unify.png"
       }
+    },
+    {
+      "id": "halo",
+      "releasesRepo": "ShadowHexYT/Halo-releases",
+      "category": "Apps",
+      "manifest": {
+        "schema": 1,
+        "id": "halo",
+        "name": "Halo",
+        "type": "app",
+        "author": "Hunter",
+        "description": "See where game sounds come from. A sound radar overlay for players with one-sided or no hearing (microtia, atresia): sound waves on a ring, edge glows, a hearing profile per ear, an in-game quick panel, and it learns your own footsteps while you play. Never names a sound.",
+        "asset": "_x64-setup.exe",
+        "installArgs": [
+          "/S"
+        ],
+        "detectName": "Halo",
+        "tags": [
+          "Accessibility",
+          "Gaming"
+        ],
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/halo.png"
+      }
     }
   ]
 }
