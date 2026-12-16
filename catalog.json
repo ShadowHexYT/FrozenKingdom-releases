@@ -212,7 +212,7 @@
         "name": "Halo",
         "type": "app",
         "author": "Hunter",
-        "description": "See where game sounds come from. A sound radar overlay for players with one-sided or no hearing (microtia, atresia): sound waves on a ring, edge glows, a hearing profile per ear, an in-game quick panel, and it learns your own footsteps while you play. Never names a sound.",
+        "description": "See where game sounds come from. A sound radar overlay for players with one-sided or no hearing (microtia, atresia): sound waves on a ring, edge glows, a hearing profile per ear, a practice range to train your ears, an in-game quick panel, and it learns your own footsteps while you play. Optional sound names, off by default.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
