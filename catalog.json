@@ -224,6 +224,69 @@
         ],
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/halo.png"
       }
+    },
+    {
+      "id": "pocketidol",
+      "releasesRepo": "ShadowHexYT/PocketIdol-releases",
+      "category": "Apps",
+      "manifest": {
+        "schema": 1,
+        "id": "pocketidol",
+        "name": "PocketIdol",
+        "type": "app",
+        "author": "Hunter",
+        "description": "A K-pop photocard and album collection tracker.",
+        "asset": "_x64-setup.exe",
+        "installArgs": [
+          "/S"
+        ],
+        "detectName": "PocketIdol",
+        "tags": [
+          "K-pop"
+        ],
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/pocketidol.png"
+      }
+    },
+    {
+      "id": "songforge",
+      "releasesRepo": "ShadowHexYT/SongForge",
+      "category": "Apps",
+      "manifest": {
+        "schema": 1,
+        "id": "songforge",
+        "name": "SongForge",
+        "type": "app",
+        "author": "Hunter",
+        "description": "Clip songs from YouTube and other sites into tagged MP3s for Spotify, with lyrics, effects, medleys and song packs.",
+        "asset": ".exe",
+        "installArgs": [
+          "/S"
+        ],
+        "detectName": "SongForge",
+        "tags": [
+          "Music"
+        ],
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/songforge.png"
+      }
+    },
+    {
+      "id": "whisparr",
+      "releasesRepo": "ShadowHexYT/WhispARR",
+      "category": "Apps",
+      "manifest": {
+        "schema": 1,
+        "id": "whisparr",
+        "name": "WhispARR",
+        "type": "app",
+        "author": "Hunter",
+        "description": "Hold a key, talk, and your words are typed anywhere. Local dictation with whisper.cpp.",
+        "asset": "_x64-setup.exe",
+        "installArgs": [
+          "/S"
+        ],
+        "detectName": "WhispARR",
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/whisparr.png"
+      }
     }
   ]
 }
