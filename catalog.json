@@ -106,7 +106,8 @@
         "type": "website",
         "description": "Shared movie and show watch list for the crew: ratings, trailers, Pick tonight.",
         "author": "Hunter",
-        "url": "https://clawbox.taile19f8c.ts.net:8446"
+        "url": "https://clawbox.taile19f8c.ts.net:8446",
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/filmboy.png"
       }
     },
     {
@@ -130,7 +131,8 @@
         "type": "website",
         "description": "A two-sided contact card (Personal / Work) you share by tapping phones. Android APK and iPhone coming soon.",
         "author": "Hunter",
-        "url": "https://github.com/ShadowHexYT/Flipside-releases/releases"
+        "url": "https://github.com/ShadowHexYT/Flipside-releases/releases",
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/flipside.png"
       }
     },
     {
