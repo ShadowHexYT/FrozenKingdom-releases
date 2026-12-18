@@ -4,17 +4,71 @@
     {
       "id": "forevermarket",
       "releasesRepo": "ShadowHexYT/ForeverMarket-releases",
-      "category": "WoW Addons"
+      "category": "WoW Addons",
+      "features": [
+        {
+          "title": "Prices in every tooltip",
+          "text": "See what an item sells for on the auction house, for both factions, right in its tooltip."
+        },
+        {
+          "title": "Market window",
+          "text": "Search any item and see its price history on a chart."
+        },
+        {
+          "title": "Deal alerts",
+          "text": "Get told when something is listed well under its usual price (/fm deals)."
+        },
+        {
+          "title": "Always fresh",
+          "text": "FrozenKingdom downloads new prices from AHledger while you play, and you can sync from inside the game."
+        }
+      ]
     },
     {
       "id": "crisptext",
       "releasesRepo": "ShadowHexYT/CrispText-releases",
-      "category": "WoW Addons"
+      "category": "WoW Addons",
+      "features": [
+        {
+          "title": "Clean damage numbers",
+          "text": "Floating numbers with your choice of size, style, colors, crit size and drop shadow."
+        },
+        {
+          "title": "Damage taken",
+          "text": "Show what hits you too, with the damage type in color or as a word."
+        },
+        {
+          "title": "Fight summaries",
+          "text": "A total for each fight, and an optional combat log that keeps the last lines."
+        },
+        {
+          "title": "XP and quests",
+          "text": "An XP progress bar and finished-quest popups, hidden at max level if you like."
+        }
+      ]
     },
     {
       "id": "compassribbon",
       "releasesRepo": "ShadowHexYT/CompassRibbon-releases",
-      "category": "WoW Addons"
+      "category": "WoW Addons",
+      "features": [
+        {
+          "title": "A compass like a shooter",
+          "text": "A ribbon along the top of the screen that shows which way everything is."
+        },
+        {
+          "title": "Quests and turn-ins",
+          "text": "Markers for quest areas and turn-ins, using Questie's positions."
+        },
+        {
+          "title": "Places you need",
+          "text": "Trainers, repair, vendors and mailboxes show up as you get near them."
+        },
+        {
+          "title": "Waypoints and party",
+          "text": "Your waypoints, party members and AskAGuard searches show on the ribbon too."
+        }
+      ]
     },
     {
       "id": "refract",
@@ -36,22 +90,94 @@
           "Twitch"
         ],
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/refract.png"
-      }
+      },
+      "features": [
+        {
+          "title": "Several streams at once",
+          "text": "Watch up to 4 Twitch, Kick or YouTube streams with layouts and presets."
+        },
+        {
+          "title": "Chat for every stream",
+          "text": "Chatterino-style chat with BTTV, FFZ and 7TV emotes, and chats you can pop out."
+        },
+        {
+          "title": "Moments and VODs",
+          "text": "Mark moments while you watch and go back through past broadcasts."
+        },
+        {
+          "title": "Channel stats",
+          "text": "Numbers for each channel and a yearly Wrapped, shown in Refract's own design."
+        }
+      ]
     },
     {
       "id": "lootroll",
       "releasesRepo": "ShadowHexYT/LootRoll-releases",
-      "category": "WoW Addons"
+      "category": "WoW Addons",
+      "features": [
+        {
+          "title": "One roll board",
+          "text": "See everyone's Need, Greed or Pass and their roll in one window."
+        },
+        {
+          "title": "Animated dice",
+          "text": "Rolls play out on d20 dice, with win and lose sounds."
+        },
+        {
+          "title": "Auto-pass rules",
+          "text": "Pass on items you never want without clicking every time."
+        },
+        {
+          "title": "Loot history",
+          "text": "Look back at who won what (/lr history)."
+        }
+      ]
     },
     {
       "id": "autotrash",
       "releasesRepo": "ShadowHexYT/AutoTrash-releases",
-      "category": "WoW Addons"
+      "category": "WoW Addons",
+      "features": [
+        {
+          "title": "Alt + Right-click",
+          "text": "Mark a bag item to always delete, always sell or always keep."
+        },
+        {
+          "title": "Sells grays for you",
+          "text": "Gray items are sold as soon as you open a vendor."
+        },
+        {
+          "title": "Stack limits",
+          "text": "Keep only as many of an item as you want and trash the rest."
+        },
+        {
+          "title": "Undo and log",
+          "text": "Everything removed is logged with an undo link, and you can pause it any time (/at pause)."
+        }
+      ]
     },
     {
       "id": "foreverbeautiful",
       "releasesRepo": "ShadowHexYT/ForeverBeautiful-releases",
-      "category": "WoW Addons"
+      "category": "WoW Addons",
+      "features": [
+        {
+          "title": "Photo mode",
+          "text": "Hide the UI and frame the shot with camera and lens tools (/fb)."
+        },
+        {
+          "title": "Color looks and filters",
+          "text": "Grade the colors and stack film filters, then add off-camera lights."
+        },
+        {
+          "title": "Portrait studio",
+          "text": "Pose your character or weapon in a lit 3D studio (/fb studio)."
+        },
+        {
+          "title": "Cinematic flights",
+          "text": "Smooth camera moves on gryphons and flight paths, with a self-timer shutter."
+        }
+      ]
     },
     {
       "id": "catchup",
@@ -74,7 +200,25 @@
           "YouTube"
         ],
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/catchup.png"
-      }
+      },
+      "features": [
+        {
+          "title": "Every show and stage",
+          "text": "Track variety shows, MVs, stages, fancams and appearances from the groups you follow."
+        },
+        {
+          "title": "Calendar and news",
+          "text": "See what's coming up and what just came out."
+        },
+        {
+          "title": "Music",
+          "text": "Rate songs, build tier lists and play the minigames."
+        },
+        {
+          "title": "Group pages",
+          "text": "Idols, members and a fan shelf for each group, in six styles to pick from."
+        }
+      ]
     },
     {
       "id": "hush",
@@ -93,7 +237,25 @@
         ],
         "detectName": "Hush Manager",
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/hush.png"
-      }
+      },
+      "features": [
+        {
+          "title": "New looks for Spotify",
+          "text": "Layouts and themes that change how the whole app looks."
+        },
+        {
+          "title": "Listening stats",
+          "text": "Your plays, scores from 1 to 10 and your own Wrapped."
+        },
+        {
+          "title": "Smarter lists",
+          "text": "Smart song lists and extra columns in every playlist."
+        },
+        {
+          "title": "Hush Home and Stage",
+          "text": "A home page you arrange yourself and a full-screen Stage view."
+        }
+      ]
     },
     {
       "id": "filmboy",
@@ -108,17 +270,71 @@
         "author": "Hunter",
         "url": "https://clawbox.taile19f8c.ts.net:8446",
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/filmboy.png"
-      }
+      },
+      "features": [
+        {
+          "title": "One shared list",
+          "text": "Movies and shows the whole crew wants to watch, in one place."
+        },
+        {
+          "title": "Ratings and trailers",
+          "text": "Rate from 1 to 10 and watch trailers right on the page."
+        },
+        {
+          "title": "Pick tonight",
+          "text": "Can't decide? Let it pick something everyone hasn't seen."
+        },
+        {
+          "title": "Games too",
+          "text": "GameBoy tracks games, your Steam library and Steam sales."
+        }
+      ]
     },
     {
       "id": "onhand",
       "releasesRepo": "ShadowHexYT/OnHand-releases",
-      "category": "WoW Addons"
+      "category": "WoW Addons",
+      "features": [
+        {
+          "title": "Counters that float",
+          "text": "Ammo, food and water, reagents, soul shards, poisons or any item you pick."
+        },
+        {
+          "title": "Low warnings",
+          "text": "A counter warns you before you run out."
+        },
+        {
+          "title": "Five looks",
+          "text": "Pick the style that fits your UI."
+        },
+        {
+          "title": "Place it anywhere",
+          "text": "Drag each counter where you want it (/onhand)."
+        }
+      ]
     },
     {
       "id": "askaguard",
       "releasesRepo": "ShadowHexYT/AskAGuard-releases",
-      "category": "WoW Addons"
+      "category": "WoW Addons",
+      "features": [
+        {
+          "title": "Press comma and ask",
+          "text": "Type who you need: a trainer, a vendor, a service or any NPC."
+        },
+        {
+          "title": "Closest one first",
+          "text": "It finds the nearest match around you."
+        },
+        {
+          "title": "Follow the arrow",
+          "text": "A TomTom arrow and a Compass Ribbon marker lead you there."
+        },
+        {
+          "title": "Built on Questie",
+          "text": "Uses Questie's NPC data, so Questie needs to be installed."
+        }
+      ]
     },
     {
       "id": "flipside",
@@ -133,7 +349,25 @@
         "author": "Hunter",
         "url": "https://github.com/ShadowHexYT/Flipside-releases/releases",
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/flipside.png"
-      }
+      },
+      "features": [
+        {
+          "title": "Two sides",
+          "text": "A Personal side for your socials and a Work side for LinkedIn, email and title."
+        },
+        {
+          "title": "Tap phones",
+          "text": "Share your card by holding phones together."
+        },
+        {
+          "title": "QR fallback",
+          "text": "Show a code when tapping isn't an option."
+        },
+        {
+          "title": "Save people",
+          "text": "Keep cards you receive in People or your phone contacts."
+        }
+      ]
     },
     {
       "id": "readout",
@@ -156,7 +390,25 @@
           "Translate"
         ],
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/readout.png"
-      }
+      },
+      "features": [
+        {
+          "title": "Draw a box, hear it",
+          "text": "Pick any part of the screen and Readout reads the text in it aloud."
+        },
+        {
+          "title": "Reads when it changes",
+          "text": "Trigger it with a hotkey, every few seconds, or whenever the text changes."
+        },
+        {
+          "title": "A profile per game",
+          "text": "Settings switch on their own when you start a game, with a voice per character."
+        },
+        {
+          "title": "Live translate",
+          "text": "Hear Korean, Japanese or any other language in English, with captions."
+        }
+      ]
     },
     {
       "id": "keepr",
@@ -179,7 +431,25 @@
           "Disk space"
         ],
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/keepr.png"
-      }
+      },
+      "features": [
+        {
+          "title": "See what fills your PC",
+          "text": "A map of every drive that shows what takes up the space."
+        },
+        {
+          "title": "Clean up safely",
+          "text": "Clear junk you can safely remove, and see what needs a second look."
+        },
+        {
+          "title": "Uninstall cleanly",
+          "text": "Remove apps along with their leftover files and registry entries."
+        },
+        {
+          "title": "Updates and tweaks",
+          "text": "Windows, driver and app updates, startup apps and performance tweaks in one place."
+        }
+      ]
     },
     {
       "id": "whatmakesasong",
@@ -202,7 +472,25 @@
           "Stem splitter"
         ],
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/whatmakesasong.png"
-      }
+      },
+      "features": [
+        {
+          "title": "Split any song",
+          "text": "Break it into vocals, drums, bass, guitar, keys and more."
+        },
+        {
+          "title": "The Studio",
+          "text": "Solo or mute each part, loop a section and add a click track."
+        },
+        {
+          "title": "Learn it",
+          "text": "Practice mode, a speed trainer, chord sheets and synced lyrics."
+        },
+        {
+          "title": "Save what you need",
+          "text": "Export parts and mixes as tagged WAV files, like a karaoke version."
+        }
+      ]
     },
     {
       "id": "unify",
@@ -225,7 +513,25 @@
           "Launchers"
         ],
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/unify.png"
-      }
+      },
+      "features": [
+        {
+          "title": "Every launcher in Steam",
+          "text": "Battle.net, Epic, GOG, Ubisoft, EA and Xbox games show up in your Steam library."
+        },
+        {
+          "title": "Launch the right way",
+          "text": "Games start through their own launcher, so there's no extra login prompt."
+        },
+        {
+          "title": "Play time and artwork",
+          "text": "Play time is tracked, and covers come from SteamGridDB."
+        },
+        {
+          "title": "Owned but not installed",
+          "text": "See the games you own that aren't installed yet."
+        }
+      ]
     },
     {
       "id": "halo",
@@ -248,7 +554,25 @@
           "Gaming"
         ],
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/halo.png"
-      }
+      },
+      "features": [
+        {
+          "title": "See where sounds come from",
+          "text": "A sound radar around the middle of your screen for any game."
+        },
+        {
+          "title": "Made for one-sided hearing",
+          "text": "Built for players with hearing on one side, and helpful for anyone hard of hearing."
+        },
+        {
+          "title": "A profile per game",
+          "text": "It switches on its own when a game is in front."
+        },
+        {
+          "title": "Your hearing, your setup",
+          "text": "A hearing check, ring themes, edge glow and controller rumble."
+        }
+      ]
     },
     {
       "id": "pocketidol",
@@ -270,7 +594,25 @@
           "K-pop"
         ],
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/pocketidol.png"
-      }
+      },
+      "features": [
+        {
+          "title": "Cards and albums",
+          "text": "Track your photocards, album copies per version and merch like lightsticks."
+        },
+        {
+          "title": "Live scan",
+          "text": "Hold cards and albums up to the camera and they're ticked off. Nothing from the camera is saved."
+        },
+        {
+          "title": "Set progress",
+          "text": "See how close you are to finishing each set, and what your collection is worth."
+        },
+        {
+          "title": "Backup and restore",
+          "text": "Move your whole collection between PC and phone with one file."
+        }
+      ]
     },
     {
       "id": "songforge",
@@ -292,7 +634,25 @@
           "Music"
         ],
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/songforge.png"
-      }
+      },
+      "features": [
+        {
+          "title": "Songs from any link",
+          "text": "Paste a YouTube, TikTok, SoundCloud or other link, or a whole playlist, and clip out the song."
+        },
+        {
+          "title": "Studio editor",
+          "text": "Trim precisely, change speed and pitch, add effects, or make an instrumental."
+        },
+        {
+          "title": "Tags, covers and lyrics",
+          "text": "Title, artist, album art and synced lyrics are filled in and saved into the MP3."
+        },
+        {
+          "title": "Library and sharing",
+          "text": "A built-in player with playlists, medleys, and song packs to send to friends."
+        }
+      ]
     },
     {
       "id": "whisparr",
@@ -311,7 +671,25 @@
         ],
         "detectName": "WhispARR",
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/whisparr.png"
-      }
+      },
+      "features": [
+        {
+          "title": "Hold a key and talk",
+          "text": "Your words are typed into whatever app you're in."
+        },
+        {
+          "title": "Fully local",
+          "text": "Speech is turned into text on your PC with whisper.cpp. Nothing is uploaded."
+        },
+        {
+          "title": "Dictionary and snippets",
+          "text": "Teach it your words and add text you type often."
+        },
+        {
+          "title": "Style per app",
+          "text": "Formatting changes with the app you're typing in."
+        }
+      ]
     }
   ]
 }
