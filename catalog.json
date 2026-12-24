@@ -690,6 +690,47 @@
           "text": "Formatting changes with the app you're typing in."
         }
       ]
+    },
+    {
+      "id": "loottheworld",
+      "releasesRepo": "ShadowHexYT/LootTheWorld-releases",
+      "category": "Apps",
+      "manifest": {
+        "schema": 1,
+        "id": "loottheworld",
+        "name": "Loot the World",
+        "type": "app",
+        "author": "Hunter",
+        "description": "Great heists, lost treasure and unsolved mysteries: 211 case files, a world map with 226,000 shipwrecks, and treasure hunts you can join.",
+        "asset": "_x64-setup.exe",
+        "installArgs": [
+          "/S"
+        ],
+        "detectName": "Loot the World",
+        "tags": [
+          "Heists",
+          "Treasure"
+        ],
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/loottheworld.png"
+      },
+      "features": [
+        {
+          "title": "Explore the world map",
+          "text": "Every case and 226,000 real shipwrecks on a globe, with a slider from 3000 BC to today."
+        },
+        {
+          "title": "Read the case files",
+          "text": "How heists, escapes, cons and spy jobs were planned, what went wrong and what's still missing."
+        },
+        {
+          "title": "Find what's still out there",
+          "text": "Treasure nobody has found, stolen art and the rewards still on offer."
+        },
+        {
+          "title": "Join a real hunt",
+          "text": "Open treasure hunts, public digs and unsolved codes, with how to take part."
+        }
+      ]
     }
   ]
 }
