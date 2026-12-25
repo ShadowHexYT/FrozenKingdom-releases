@@ -731,6 +731,47 @@
           "text": "Open treasure hunts, public digs and unsolved codes, with how to take part."
         }
       ]
+    },
+    {
+      "id": "whatmakesakiller",
+      "releasesRepo": "ShadowHexYT/WhatMakesAKiller-releases",
+      "category": "Apps",
+      "manifest": {
+        "schema": 1,
+        "id": "whatmakesakiller",
+        "name": "What Makes a Killer?",
+        "type": "app",
+        "author": "Hunter",
+        "description": "Serial killers around the world on one globe: 41 full case files with maps of where people were last seen and found, and 1,845 short entries.",
+        "asset": "_x64-setup.exe",
+        "installArgs": [
+          "/S"
+        ],
+        "detectName": "What Makes a Killer",
+        "tags": [
+          "True crime",
+          "History"
+        ],
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/whatmakesakiller.png"
+      },
+      "features": [
+        {
+          "title": "Turn the globe",
+          "text": "1,886 cases that glow where the crimes happened, filtered by status, region and decade."
+        },
+        {
+          "title": "Follow a case on its map",
+          "text": "Where people were last seen, where they were found and who was never found, on a timeline you can play."
+        },
+        {
+          "title": "Read what is known about why",
+          "text": "Backgrounds, what experts and courts found, and popular explanations that don't hold up."
+        },
+        {
+          "title": "Choose how much detail",
+          "text": "Pick No gore or Full detail the first time it opens, and switch any time."
+        }
+      ]
     }
   ]
 }
