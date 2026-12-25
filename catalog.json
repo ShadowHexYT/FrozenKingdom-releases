@@ -701,7 +701,7 @@
         "name": "Loot the World",
         "type": "app",
         "author": "Hunter",
-        "description": "Great heists, lost treasure and unsolved mysteries: 211 case files, blueprints of the jobs, getaway maps, and a world map with 226,000 shipwrecks.",
+        "description": "Great heists, lost treasure and unsolved mysteries: 211 case files with pictures of the loot, 70 blueprints, getaway maps, and a world map with 226,000 shipwrecks.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -720,11 +720,11 @@
         },
         {
           "title": "Step through the blueprints",
-          "text": "Eleven jobs drawn as the crew might have planned them, with the route to follow or play."
+          "text": "All 50 heists and 20 other cases drawn as the crew might have planned them, with the route to follow or play."
         },
         {
-          "title": "Follow the getaway and the loot",
-          "text": "How they got away, where it all went and what is still missing."
+          "title": "See the loot",
+          "text": "Pictures of what was taken, lost or found, piece by piece, and what became of it."
         },
         {
           "title": "Join a real hunt",
