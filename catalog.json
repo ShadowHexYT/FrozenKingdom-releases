@@ -701,7 +701,7 @@
         "name": "Loot the World",
         "type": "app",
         "author": "Hunter",
-        "description": "Great heists, lost treasure and unsolved mysteries: 211 case files, a world map with 226,000 shipwrecks, and treasure hunts you can join.",
+        "description": "Great heists, lost treasure and unsolved mysteries: 211 case files, blueprints of the jobs, getaway maps, and a world map with 226,000 shipwrecks.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -716,15 +716,15 @@
       "features": [
         {
           "title": "Explore the world map",
-          "text": "Every case and 226,000 real shipwrecks on a globe, with a slider from 3000 BC to today."
+          "text": "Every case and 226,000 searchable shipwrecks on a globe, from 3000 BC to today."
         },
         {
-          "title": "Read the case files",
-          "text": "How heists, escapes, cons and spy jobs were planned, what went wrong and what's still missing."
+          "title": "Step through the blueprints",
+          "text": "Eleven jobs drawn as the crew might have planned them, with the route to follow or play."
         },
         {
-          "title": "Find what's still out there",
-          "text": "Treasure nobody has found, stolen art and the rewards still on offer."
+          "title": "Follow the getaway and the loot",
+          "text": "How they got away, where it all went and what is still missing."
         },
         {
           "title": "Join a real hunt",
