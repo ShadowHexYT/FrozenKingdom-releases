@@ -780,6 +780,39 @@
           "text": "Put two killers side by side, or see where 102 open cases stand. No gore or Full detail, your choice."
         }
       ]
+    },
+    {
+      "id": "specialbuilds",
+      "releasesRepo": "ShadowHexYT/FrozenKingdom-releases",
+      "category": "Apps",
+      "manifest": {
+        "schema": 1,
+        "id": "specialbuilds",
+        "name": "Special Builds",
+        "type": "website",
+        "description": "Fallout 76 perk cards, deck builder, legendary gear, gold bullion shop, mutations, seasons and CAMP items.",
+        "author": "Hunter",
+        "url": "https://specialbuilds.taile19f8c.ts.net",
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/specialbuilds.png"
+      },
+      "features": [
+        {
+          "title": "Every perk card",
+          "text": "Browse and search the cards by stat, with human and ghoul filters."
+        },
+        {
+          "title": "Deck builder",
+          "text": "Plan a build within the game's rules, save it and share it with a link."
+        },
+        {
+          "title": "Damage notes",
+          "text": "See how each damage card stacks with the others."
+        },
+        {
+          "title": "Gear and rewards",
+          "text": "Look up legendary gear, gold bullion items, mutations, seasons and CAMP items."
+        }
+      ]
     }
   ]
 }
