@@ -701,7 +701,7 @@
         "name": "Loot the World",
         "type": "app",
         "author": "Hunter",
-        "description": "Great heists, lost treasure and unsolved mysteries: 211 case files with pictures of the loot, 70 blueprints, getaway maps, and a world map with 226,000 shipwrecks.",
+        "description": "Great heists, lost treasure and unsolved mysteries: 211 case files to read, watch as short films or listen to, with 79 blueprints, theories, and a world map with 226,000 shipwrecks.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -715,20 +715,28 @@
       },
       "features": [
         {
+          "title": "Watch it happen",
+          "text": "192 cases play like a short documentary, with photos, maps, blueprints and the loot. Or let a voice read the file."
+        },
+        {
           "title": "Explore the world map",
           "text": "Every case and 226,000 searchable shipwrecks on a globe, from 3000 BC to today."
         },
         {
           "title": "Step through the blueprints",
-          "text": "All 50 heists and 20 other cases drawn as the crew might have planned them, with the route to follow or play."
+          "text": "All 50 heists and 29 other cases drawn as the crew might have planned them."
         },
         {
-          "title": "See the loot",
-          "text": "Pictures of what was taken, lost or found, piece by piece, and what became of it."
+          "title": "Weigh the theories",
+          "text": "34 unsolved cases with every serious idea side by side, and the evidence for and against."
         },
         {
-          "title": "Join a real hunt",
-          "text": "Open treasure hunts, public digs and unsolved codes, with how to take part."
+          "title": "Go down to the wrecks",
+          "text": "How deep 22 famous wrecks lie, true to scale, and what is left of them."
+        },
+        {
+          "title": "Keep up with the cases",
+          "text": "New arrests, verdicts and finds, plus open treasure hunts you can join."
         }
       ]
     },
