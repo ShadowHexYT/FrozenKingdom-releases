@@ -824,7 +824,7 @@
         "name": "Mimir",
         "type": "app",
         "author": "Hunter",
-        "description": "Press a key, ask Claude or ChatGPT out loud, and hear a short answer over your game or anything else. Used to be called Aside.",
+        "description": "Press a key, ask Claude or ChatGPT out loud, and hear a short answer over your game or anything else. Hold the key to talk back and forth.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -839,7 +839,7 @@
       "features": [
         {
           "title": "One key",
-          "text": "Press it, ask, and stop talking. Press it again to stop the answer."
+          "text": "Press it and ask. Hold it to talk back and forth, and press it again to stop."
         },
         {
           "title": "Answers over your game",
