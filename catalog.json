@@ -813,6 +813,47 @@
           "text": "Look up legendary gear, gold bullion items, mutations, seasons and CAMP items."
         }
       ]
+    },
+    {
+      "id": "aside",
+      "releasesRepo": "ShadowHexYT/Aside-releases",
+      "category": "Apps",
+      "manifest": {
+        "schema": 1,
+        "id": "aside",
+        "name": "Aside",
+        "type": "app",
+        "author": "Hunter",
+        "description": "Press a key, ask Claude or ChatGPT out loud, and hear the answer over your game or anything else.",
+        "asset": "_x64-setup.exe",
+        "installArgs": [
+          "/S"
+        ],
+        "detectName": "Aside",
+        "tags": [
+          "Voice",
+          "Games"
+        ],
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/aside.png"
+      },
+      "features": [
+        {
+          "title": "One key",
+          "text": "Press it, ask, and stop talking. Press it again to stop the answer."
+        },
+        {
+          "title": "Answers over your game",
+          "text": "A small card shows the answer while a natural voice reads it."
+        },
+        {
+          "title": "Looks at your screen",
+          "text": "Say \"look at my screen\" to ask about what's on it."
+        },
+        {
+          "title": "Claude or ChatGPT",
+          "text": "Uses the account you already have. No API key needed."
+        }
+      ]
     }
   ]
 }
