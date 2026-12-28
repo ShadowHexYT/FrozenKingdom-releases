@@ -824,7 +824,7 @@
         "name": "Mimir",
         "type": "app",
         "author": "Hunter",
-        "description": "Press a key, ask Claude or ChatGPT out loud, and hear a short answer over your game or anything else. Hold the key to talk back and forth.",
+        "description": "Press a key or say \"Hey Mimir\", ask Claude or ChatGPT out loud, and hear a short answer over your game or anything else.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -838,20 +838,20 @@
       },
       "features": [
         {
-          "title": "One key",
-          "text": "Press it and ask. Hold it to talk back and forth, and press it again to stop."
+          "title": "One key or \"Hey Mimir\"",
+          "text": "Press it and ask, or hold it to talk back and forth. Turn on \"Hey Mimir\" to ask without the key."
         },
         {
           "title": "Answers over your game",
           "text": "A small card shows the answer while a natural voice reads it. Ask \"What is this?\" about what's on your screen."
         },
         {
-          "title": "Pin it",
-          "text": "Say \"pin it to my screen\" to keep a list up while you play. Up to two stay until you unpin them."
+          "title": "Pins and timers",
+          "text": "Say \"pin it to my screen\" to keep a list up while you play, or \"set a timer for 10 minutes\"."
         },
         {
           "title": "Claude or ChatGPT",
-          "text": "Uses the account you already have. No API key needed."
+          "text": "Uses the account you already have, and can install what it needs. No API key needed."
         }
       ]
     }
