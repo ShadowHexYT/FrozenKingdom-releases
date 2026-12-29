@@ -229,7 +229,7 @@
         "id": "hush",
         "name": "Hush",
         "type": "app",
-        "description": "A mod for the Spotify app: new layouts and themes, listening stats, levels and achievements, scores and notes, synced lyrics, smart song lists and more. Works on its own, keeps itself working after Spotify updates, and one click puts stock Spotify back.",
+        "description": "Customize Spotify on Windows and Apple silicon Macs with synced lyrics, listening stats, scores, and smart song lists. Build playlists from an artist, back them up, and restore a copy. Hush Manager keeps the mod updated and can restore stock Spotify.",
         "author": "Hunter",
         "asset": "_x64-setup.exe",
         "installArgs": [
@@ -248,8 +248,8 @@
           "text": "Your plays, scores from 1 to 10 and your own Wrapped."
         },
         {
-          "title": "Smarter lists",
-          "text": "Smart song lists and extra columns in every playlist."
+          "title": "Playlist tools",
+          "text": "Pick songs from an artist, filter by your plays or scores, and restore earlier playlist versions."
         },
         {
           "title": "Hush Home and Stage",
