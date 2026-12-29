@@ -19,7 +19,8 @@ updates keep coming while it's closed.
 - **WoW Forever addons**: Forever Market (auction prices, synced automatically), LootRoll (a clearer
   Need/Greed/Pass window with everyone's rolls and animated dice), AutoTrash (Alt + Right-click any
   bag item to always delete, sell or keep it), CrispText, Compass Ribbon
-- **Applications**: Refract (multi-stream Twitch client)
+- **Applications** include Refract, Wisp, Mimir, Readout and Halo. Open Special Builds to plan a Fallout 76 loadout.
+- Checks up to four releases at once and uses cached results when GitHub limits requests.
 - A gold **Play** button that updates your addons and starts WoW: Forever
 - A page for every project: all versions (roll back if an update breaks something), automatic
   settings backups before updates with one-click restore, and commands you can copy into chat

@@ -80,7 +80,7 @@
         "name": "Refract",
         "type": "app",
         "author": "Hunter",
-        "description": "A desktop Twitch client: up to 4 streams at once with custom layouts, chat with BTTV / FFZ / 7TV emotes, an ad shield, go-live alerts, XP and achievements.",
+        "description": "Watch up to four Twitch, Kick or YouTube streams in custom layouts on Windows and Mac. Follow chats, save moments and claim Twitch bonuses.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -97,8 +97,8 @@
           "text": "Watch up to 4 Twitch, Kick or YouTube streams with layouts and presets."
         },
         {
-          "title": "Chat for every stream",
-          "text": "Chatterino-style chat with BTTV, FFZ and 7TV emotes, and chats you can pop out."
+          "title": "Chat and channel points",
+          "text": "Follow each chat with BTTV, FFZ and 7TV emotes. Open Twitch to claim a bonus and the window closes once the chest is gone."
         },
         {
           "title": "Moments and VODs",
@@ -379,7 +379,7 @@
         "name": "Readout",
         "type": "app",
         "author": "Hunter",
-        "description": "Reads any part of your screen out loud: game dialogue, subtitles, menus, with big captions and a voice per character. Live translate turns Korean, Japanese and other streams into English voice and captions.",
+        "description": "Read game dialogue, subtitles and menus aloud. Translate live streams into English voice and captions, then search saved lines in either language.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -405,8 +405,8 @@
           "text": "Settings switch on their own when you start a game, with a voice per character."
         },
         {
-          "title": "Live translate",
-          "text": "Hear Korean, Japanese or any other language in English, with captions."
+          "title": "Live translation",
+          "text": "Listen in English and follow along with captions. With history enabled, search original lines and translations."
         }
       ]
     },
@@ -543,7 +543,7 @@
         "name": "Halo",
         "type": "app",
         "author": "Hunter",
-        "description": "See where game sounds come from. A sound radar overlay for players with one-sided or no hearing (microtia, atresia): sound waves on a ring, edge glows, a hearing profile per ear, a practice range to train your ears, an in-game quick panel, and it learns your own footsteps while you play. Optional sound names, off by default.",
+        "description": "See where game sounds come from with a wave ring, edge glow and cues tuned to each ear. Save sounds from your games and practice recognizing their direction.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -557,8 +557,8 @@
       },
       "features": [
         {
-          "title": "See where sounds come from",
-          "text": "A sound radar around the middle of your screen for any game."
+          "title": "Radar studio",
+          "text": "Adjust the wave ring and edge glow, follow simultaneous sounds by pitch and save a game sound for practice."
         },
         {
           "title": "Made for one-sided hearing",
@@ -790,27 +790,27 @@
         "id": "specialbuilds",
         "name": "Special Builds",
         "type": "website",
-        "description": "Fallout 76 perk cards, deck builder, legendary gear, gold bullion shop, mutations, seasons and CAMP items.",
+        "description": "Plan a Fallout 76 loadout and see how perks, gear and mutations affect your damage and resistances.",
         "author": "Hunter",
         "url": "https://specialbuilds.taile19f8c.ts.net",
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/specialbuilds.png"
       },
       "features": [
         {
-          "title": "Every perk card",
-          "text": "Browse and search the cards by stat, with human and ghoul filters."
+          "title": "Plan your perks",
+          "text": "Set your S.P.E.C.I.A.L. points, choose perk ranks and see which legendary slots unlock at your level."
         },
         {
-          "title": "Deck builder",
-          "text": "Plan a build within the game's rules, save it and share it with a link."
+          "title": "Customize your gear",
+          "text": "Pick a weapon, add mods and legendary effects, then equip armor or Power Armor."
         },
         {
-          "title": "Damage notes",
-          "text": "See how each damage card stacks with the others."
+          "title": "Compare damage and defenses",
+          "text": "Pick a target to estimate damage per hit and per second. Change gear or mutations to see how your resistances shift."
         },
         {
-          "title": "Gear and rewards",
-          "text": "Look up legendary gear, gold bullion items, mutations, seasons and CAMP items."
+          "title": "Save and share builds",
+          "text": "Save loadouts in your browser or send a link that opens your build with its perks and gear equipped."
         }
       ]
     },
@@ -824,7 +824,7 @@
         "name": "Mimir",
         "type": "app",
         "author": "Hunter",
-        "description": "Press a key or say \"Hey Mimir\" to ask Claude or ChatGPT over your game. Get spoken answers, compare screenshots, check off pinned lists and track timers.",
+        "description": "Ask Claude or ChatGPT over your game by voice or hotkey. Mimir keeps wake listening ready while larger speech models rest between questions.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -838,8 +838,8 @@
       },
       "features": [
         {
-          "title": "One key or \"Hey Mimir\"",
-          "text": "Tap to ask, hold to talk back and forth, or choose a custom wake phrase."
+          "title": "Hands-free standby",
+          "text": "Choose a wake phrase or use a key. With wake listening on, the larger speech models unload after one idle minute."
         },
         {
           "title": "Answers over your game",
@@ -852,6 +852,44 @@
         {
           "title": "Claude or ChatGPT",
           "text": "Use your existing accounts. Choose a voice for each assistant or let Mimir pick who answers."
+        }
+      ]
+    },
+    {
+      "id": "wisp",
+      "releasesRepo": "ShadowHexYT/Wisp-releases",
+      "category": "Apps",
+      "manifest": {
+        "schema": 1,
+        "id": "wisp",
+        "name": "Wisp",
+        "type": "app",
+        "description": "See where you look with a click-through gaze bubble for the Tobii Eye Tracker 5 on Windows.",
+        "author": "Hunter",
+        "asset": "_x64-setup.exe",
+        "installArgs": [
+          "/S"
+        ],
+        "detectName": "Wisp",
+        "category": "Apps",
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/main/icons/wisp.png"
+      },
+      "features": [
+        {
+          "title": "Toggle the bubble",
+          "text": "Press Ctrl+Alt+G or click the tray icon to show or hide your gaze without interrupting your clicks."
+        },
+        {
+          "title": "Choose your look",
+          "text": "Pick Bubble, Ring, Glow or Dot and adjust the color, size, opacity and smoothing."
+        },
+        {
+          "title": "Fine-tune your screen",
+          "text": "Set your screen curve, compare adjustments and correct individual spots with Ctrl+Alt+F."
+        },
+        {
+          "title": "Show viewers where you look",
+          "text": "Share Wisp Stream View to put the bubble on your stream while keeping it off your own screen."
         }
       ]
     }
