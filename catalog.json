@@ -864,7 +864,7 @@
         "id": "wisp",
         "name": "Wisp",
         "type": "app",
-        "description": "See where you look with a click-through gaze bubble for the Tobii Eye Tracker 5 on Windows.",
+        "description": "Show where you look on your screen or stream with a click-through bubble for the Tobii Eye Tracker 5 on Windows.",
         "author": "Hunter",
         "asset": "_x64-setup.exe",
         "installArgs": [
@@ -880,16 +880,16 @@
           "text": "Press Ctrl+Alt+G or click the tray icon to show or hide your gaze without interrupting your clicks."
         },
         {
-          "title": "Choose your look",
-          "text": "Pick Bubble, Ring, Glow or Dot and adjust the color, size, opacity and smoothing."
+          "title": "Preview your look in Studio",
+          "text": "Try four bubble styles over a live preview, adjust smoothing and save your favorite look."
         },
         {
-          "title": "Fine-tune your screen",
-          "text": "Set your screen curve, compare adjustments and correct individual spots with Ctrl+Alt+F."
+          "title": "Fine-tune each screen",
+          "text": "Use hands-free dots or press Space at your own pace. Each screen remembers its curve and corrections."
         },
         {
           "title": "Show viewers where you look",
-          "text": "Share Wisp Stream View to put the bubble on your stream while keeping it off your own screen."
+          "text": "Share Wisp Stream View to show the selected screen and gaze bubble. Stop stream view from the tray."
         }
       ]
     }
