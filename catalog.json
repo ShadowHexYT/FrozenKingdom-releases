@@ -824,7 +824,7 @@
         "name": "Mimir",
         "type": "app",
         "author": "Hunter",
-        "description": "Press a key or say \"Hey Mimir\", ask Claude or ChatGPT out loud, and hear a short answer over your game or anything else.",
+        "description": "Press a key or say \"Hey Mimir\" to ask Claude or ChatGPT over your game. Get spoken answers, compare screenshots, check off pinned lists and track timers.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -839,19 +839,19 @@
       "features": [
         {
           "title": "One key or \"Hey Mimir\"",
-          "text": "Press it and ask, or hold it to talk back and forth. Turn on \"Hey Mimir\" to ask without the key."
+          "text": "Tap to ask, hold to talk back and forth, or choose a custom wake phrase."
         },
         {
           "title": "Answers over your game",
-          "text": "A small card shows the answer while a natural voice reads it. Ask \"What is this?\" about what's on your screen."
+          "text": "Ask about an item on your screen. Turn on screen awareness to compare it with the last one."
         },
         {
           "title": "Pins and timers",
-          "text": "Say \"pin it to my screen\" to keep a list anywhere on your screen, or \"set a timer for 10 minutes\"."
+          "text": "Check off materials in a pinned list and keep named countdowns visible while you play."
         },
         {
           "title": "Claude or ChatGPT",
-          "text": "Uses the account you already have, and can install what it needs. No API key needed."
+          "text": "Use your existing accounts. Choose a voice for each assistant or let Mimir pick who answers."
         }
       ]
     }
