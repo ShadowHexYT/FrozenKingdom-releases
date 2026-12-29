@@ -824,7 +824,7 @@
         "name": "Mimir",
         "type": "app",
         "author": "Hunter",
-        "description": "Ask Claude or ChatGPT over your game by voice or hotkey. Mimir keeps wake listening ready while larger speech models rest between questions.",
+        "description": "Ask Claude or ChatGPT without leaving your game. Hear the answer or place the card anywhere on your screen, then follow up by voice or text.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -843,11 +843,11 @@
         },
         {
           "title": "Answers over your game",
-          "text": "Ask about an item on your screen. Start a follow-up within a minute to keep the conversation going, even after the card fades."
+          "text": "Place the answer card on a preview of your display. Ask a follow-up within a minute, even after the card fades."
         },
         {
           "title": "Pins and timers",
-          "text": "Check off materials in a pinned list and keep named countdowns visible while you play."
+          "text": "Track timers, jump to pinned lists and check off items in the quick panel without leaving your game."
         },
         {
           "title": "Claude or ChatGPT",
