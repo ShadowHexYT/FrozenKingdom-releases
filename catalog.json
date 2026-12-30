@@ -902,7 +902,7 @@
         "id": "waypoint",
         "name": "Waypoint",
         "type": "app",
-        "description": "Build a day-by-day itinerary from your favorite places, follow your route, and keep a private photo journal.",
+        "description": "See your day on a map, find stops that fit, and catch tight connections before you go. Save memories in a private photo journal.",
         "author": "Hunter",
         "asset": "_x64-setup.exe",
         "installArgs": [
@@ -917,20 +917,20 @@
       },
       "features": [
         {
-          "title": "Preview your trip",
-          "text": "Choose a city and dates, describe what you like, and pick your must-sees. Review each day before saving."
+          "title": "Follow your route",
+          "text": "Open any day with numbered stops, time between places, and a map. Seoul and the Las Vegas Strip have offline street maps."
         },
         {
-          "title": "Find places offline",
-          "text": "Search a built-in guide to cities, sights, restaurants, and hotels. Add a place by hand or search online for more options."
+          "title": "Pick up where you left off",
+          "text": "Drafts stay on this device. Set arrival and departure hours, swap a stop, or undo a change before saving."
         },
         {
-          "title": "Plan around reservations",
-          "text": "Fill open time without moving existing stops. Follow your route in Travel Mode and adjust it when plans change."
+          "title": "Find places that fit",
+          "text": "Search the guide, bookmark places, and use Fit my day to see what works around your plans and travel time."
         },
         {
-          "title": "Share a trip, keep a private journal",
-          "text": "Plan with friends on a server you choose. Keep your notes, ratings, and photos private until you share them."
+          "title": "Check your trip",
+          "text": "Review short transfers, venue hours, and private reservations. See the proposed time before moving a stop."
         }
       ]
     },
