@@ -584,7 +584,7 @@
         "name": "PocketIdol",
         "type": "app",
         "author": "Hunter",
-        "description": "Scan K-pop photocards, albums and lightsticks, find missing prints, and track what you paid and what your collection is worth.",
+        "description": "Scan K-pop photocards, albums and lightsticks with a webcam or iPhone Safari over private Wi-Fi. Track copies, compare asking prices and chart your collection.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -597,20 +597,20 @@
       },
       "features": [
         {
-          "title": "Scan a stack",
-          "text": "Filter by group or release, compare the closest prints and review uncertain matches beside the camera."
+          "title": "Scan with iPhone",
+          "text": "Pair Safari over private Wi-Fi after local certificate setup. Review each match and save it to the PC without an Apple developer account."
         },
         {
-          "title": "Finish your sets",
-          "text": "See favorite groups, find missing pictures, update checklist packs and mark several cards for trade or sale at once."
+          "title": "Inspect a print",
+          "text": "Enlarge card photos, browse neighboring prints, add copies and update your wishlist."
         },
         {
-          "title": "Track prices",
-          "text": "Follow collection value, asking price changes, duplicate estimates, wishlist costs and the sales you recorded."
+          "title": "Compare prices",
+          "text": "Search eight stores for an item or check up to 20 prints across three stores. Track confirmed offers and refresh on demand."
         },
         {
-          "title": "Find every copy",
-          "text": "Look up binder locations, print checklists and export your collection or a full local backup."
+          "title": "Follow your collection",
+          "text": "Chart value and copy history, find binder locations, print checklists and export backups."
         }
       ]
     },
