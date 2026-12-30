@@ -345,7 +345,7 @@
         "id": "flipside",
         "name": "Flipside",
         "type": "website",
-        "description": "A two-sided contact card (Personal / Work) you share by tapping phones. Android APK and iPhone coming soon.",
+        "description": "Choose which Personal or Work details to share by QR code or NFC. Download the Android test build for ARM64 phones.",
         "author": "Hunter",
         "url": "https://github.com/ShadowHexYT/Flipside-releases/releases",
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/flipside.png"
@@ -353,19 +353,19 @@
       "features": [
         {
           "title": "Two sides",
-          "text": "A Personal side for your socials and a Work side for LinkedIn, email and title."
+          "text": "Keep socials on Personal and your job title and LinkedIn on Work. Tap the artwork to flip."
         },
         {
-          "title": "Tap phones",
-          "text": "Share your card by holding phones together."
+          "title": "Choose what to share",
+          "text": "Check the details you want to send. Each side keeps its own selection until you close the app."
         },
         {
-          "title": "QR fallback",
-          "text": "Show a code when tapping isn't an option."
+          "title": "Tap or scan",
+          "text": "Show your QR code or hold two compatible Android phones together to share by NFC."
         },
         {
-          "title": "Save people",
-          "text": "Keep cards you receive in People or your phone contacts."
+          "title": "People",
+          "text": "Save a card in Flipside, add it to your phone contacts, and search your private notes."
         }
       ]
     },
