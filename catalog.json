@@ -584,7 +584,7 @@
         "name": "PocketIdol",
         "type": "app",
         "author": "Hunter",
-        "description": "Scan K-pop photocards, albums and lightsticks on Windows or a paired iPhone. Track prices, find each copy in your binders and see which cards you still need.",
+        "description": "Scan K-pop photocards, albums and lightsticks, find missing prints, and track what you paid and what your collection is worth.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -597,20 +597,20 @@
       },
       "features": [
         {
-          "title": "Live scan",
-          "text": "Review cards on Windows or pair PocketIdol 0.9.0 for iPhone on your home network. Save each confirmed copy to the PC and undo a recent scan."
+          "title": "Scan a stack",
+          "text": "Filter by group or release, compare the closest prints and review uncertain matches beside the camera."
         },
         {
-          "title": "Binders and checklists",
-          "text": "Find each copy by binder, page and pocket. Check missing cards by album or member and keep track of lightstick versions by group."
+          "title": "Finish your sets",
+          "text": "See favorite groups, find missing pictures, update checklist packs and mark several cards for trade or sale at once."
         },
         {
-          "title": "Prices and purchases",
-          "text": "See price history, compare what you paid with current estimates and check the value of duplicates. Refresh store listings on demand."
+          "title": "Track prices",
+          "text": "Follow collection value, asking price changes, duplicate estimates, wishlist costs and the sales you recorded."
         },
         {
-          "title": "Exports and backups",
-          "text": "Export your inventory and wishlist or a spreadsheet of individual purchases. Save full backups with pictures and turn on optional daily backups."
+          "title": "Find every copy",
+          "text": "Look up binder locations, print checklists and export your collection or a full local backup."
         }
       ]
     },
