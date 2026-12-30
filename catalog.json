@@ -824,7 +824,7 @@
         "name": "Mimir",
         "type": "app",
         "author": "Hunter",
-        "description": "Ask Claude or ChatGPT without leaving your game. Hear replies in one of eight local voices, correct a question by voice and open sources from the answer card.",
+        "description": "Ask Claude or ChatGPT without leaving your game. Hear replies in one of eight local voices and see real photos, game items and sources on the answer card.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -843,7 +843,7 @@
         },
         {
           "title": "Answers over your game",
-          "text": "Place the card anywhere, check the sources behind an answer and correct a misheard detail. Follow up within a minute, even after the card fades."
+          "text": "Place the card anywhere. Ask for a game item picture or labeled group photos, correct a question by voice and follow up within a minute."
         },
         {
           "title": "Pins and timers",
