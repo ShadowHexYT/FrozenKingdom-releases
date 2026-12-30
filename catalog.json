@@ -940,20 +940,20 @@
       "category": "Apps",
       "features": [
         {
-          "title": "Learn Korean and Japanese",
-          "text": "Choose a light or dark theme for all 256 lessons. Trace Hangul, kana, and kanji, then build words and sentences from memory in chapter checks."
+          "title": "Choose a course",
+          "text": "Start with Korean, Japanese, Mandarin, Taiwan Mandarin, or Vietnamese. Each path has 128 lessons and remembers your place. Taiwan also introduces Hokkien."
         },
         {
-          "title": "Practice with songs and scenes",
-          "text": "Use 32 songs by eight groups to remember words and sentences. Try a drama scene or a Japanese skit, or loop a line from your own file."
+          "title": "Listen and speak offline",
+          "text": "Press Listen to hear a recording or a built-in voice. Take a role, record your reply, and listen back. Hokkien uses recorded words and self-check."
         },
         {
-          "title": "Explore Korea and Japan",
-          "text": "Browse PC cafés, arcades, markets, landmarks, and day trips. Each field guide includes a local phrase, a map, and ideas for what to try."
+          "title": "Remember a phrase through a song",
+          "text": "Pick from 32 songs by eight groups. Build an original sentence around a word you remember, or practice a scene with your own media and captions."
         },
         {
-          "title": "Speak both languages offline",
-          "text": "Take a role at a PC café or an arcade. Compare the transcript with the model, listen to your recording, and practice difficult lines again."
+          "title": "Explore five destinations",
+          "text": "Find PC cafés, night markets, day trips, and local food in 162 guides to Korea, Japan, China, Taiwan, and Vietnam. Save a phrase for your trip."
         }
       ],
       "manifest": {
@@ -962,7 +962,7 @@
         "name": "Haru",
         "type": "app",
         "author": "Hunter",
-        "description": "Study Korean and Japanese in light or dark mode. Build sentences, practice with songs, speak offline, and explore both countries.",
+        "description": "Learn Korean, Japanese, Mandarin, Taiwan Mandarin, and Vietnamese. Practice with offline voices, songs, and travel guides.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -971,6 +971,9 @@
         "tags": [
           "Korean",
           "Japanese",
+          "Chinese",
+          "Taiwan",
+          "Vietnamese",
           "Travel"
         ],
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/haru.png"
