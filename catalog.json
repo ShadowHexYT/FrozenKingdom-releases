@@ -345,7 +345,7 @@
         "id": "flipside",
         "name": "Flipside",
         "type": "website",
-        "description": "Flip between Personal and Work cards, choose what to share, and exchange details by QR code or NFC. Android ARM64 prerelease.",
+        "description": "Flip between Personal and Work, choose what to share, and exchange cards by QR code or NFC. Flipside warns you if a card fails to save. Android ARM64 prerelease.",
         "author": "Hunter",
         "url": "https://github.com/ShadowHexYT/Flipside-releases/releases",
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/flipside.png"
