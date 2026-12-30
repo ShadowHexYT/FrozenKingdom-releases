@@ -420,7 +420,7 @@
         "name": "Keepr",
         "type": "app",
         "author": "Hunter",
-        "description": "See what fills each drive, review what you can free and restore files from the undo bin. Explore disk maps, find duplicates and remove unused apps.",
+        "description": "See free space at a glance. Scan a drive or check for files when you choose, review cleanup suggestions and restore files from the undo bin.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -439,7 +439,7 @@
         },
         {
           "title": "Choose what to clean",
-          "text": "Review files and see what frees space now and what moves to the undo bin. Quick cleanup skips the Recycle Bin and Trash."
+          "text": "Click Check for files to review what frees space now and what moves to the undo bin. Downloads monitoring is optional."
         },
         {
           "title": "Uninstall cleanly",
