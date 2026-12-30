@@ -584,7 +584,7 @@
         "name": "PocketIdol",
         "type": "app",
         "author": "Hunter",
-        "description": "A K-pop photocard and album collection tracker.",
+        "description": "Scan K-pop photocards, albums and lightsticks. Track duplicates, purchase costs and asking prices in one inventory.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -597,20 +597,20 @@
       },
       "features": [
         {
-          "title": "Cards and albums",
-          "text": "Track your photocards, album copies per version and merch like lightsticks."
+          "title": "Cards, albums and lightsticks",
+          "text": "Track every copy, check off lightstick versions by group and see which photocards you still need."
         },
         {
           "title": "Live scan",
-          "text": "Hold cards and albums up to the camera and they're ticked off. Nothing from the camera is saved."
+          "text": "Scan a card, binder page, album or lightstick box. Match unboxed lightsticks against your photos. Camera frames are discarded."
         },
         {
-          "title": "Set progress",
-          "text": "See how close you are to finishing each set, and what your collection is worth."
+          "title": "Inventory prices",
+          "text": "Compare what you paid with your own values, past sales and store asking prices. Refresh tracked listings when you want."
         },
         {
           "title": "Backup and restore",
-          "text": "Move your whole collection between PC and phone with one file."
+          "text": "Keep your collection, photos, purchase costs and price history together in one backup file."
         }
       ]
     },
