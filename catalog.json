@@ -420,7 +420,7 @@
         "name": "Keepr",
         "type": "app",
         "author": "Hunter",
-        "description": "See what fills your PC and clear it out safely: disk map, cleaner, uninstaller that removes leftovers, games library, move to another drive, similar photos, browser trackers and Windows tweaks.",
+        "description": "See what fills each drive, review what you can free and restore files from the undo bin. Explore disk maps, find duplicates and remove unused apps.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -434,12 +434,12 @@
       },
       "features": [
         {
-          "title": "See what fills your PC",
-          "text": "A map of every drive that shows what takes up the space."
+          "title": "Drive overview",
+          "text": "Choose a drive to see how full it is. Scan it for a breakdown by file type and open the map to explore folders."
         },
         {
-          "title": "Clean up safely",
-          "text": "Clear junk you can safely remove, and see what needs a second look."
+          "title": "Choose what to clean",
+          "text": "Review files and see what frees space now and what moves to the undo bin. Quick cleanup skips the Recycle Bin and Trash."
         },
         {
           "title": "Uninstall cleanly",
