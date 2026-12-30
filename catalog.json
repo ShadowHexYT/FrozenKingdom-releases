@@ -584,7 +584,7 @@
         "name": "PocketIdol",
         "type": "app",
         "author": "Hunter",
-        "description": "Scan K-pop photocards with multi-frame matching. Track albums, lightsticks, duplicates, costs and prices.",
+        "description": "Scan K-pop photocards, albums and lightsticks from your PC or paired iPhone. Track prices and export your inventory and wishlist.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -602,15 +602,15 @@
         },
         {
           "title": "Live scan",
-          "text": "Scan a card, binder page, album or lightstick box. Match unboxed lightsticks against your photos. Camera frames are discarded."
+          "text": "Scan on Windows or pair PocketIdol for iPhone 0.5.0 on your home network. Confirm each phone scan to save it on the PC."
         },
         {
           "title": "Inventory prices",
           "text": "Compare what you paid with your own values, past sales and store asking prices. Refresh tracked listings when you want."
         },
         {
-          "title": "Backup and restore",
-          "text": "Keep your collection, photos, purchase costs and price history together in one backup file."
+          "title": "Export and backup",
+          "text": "Export your inventory, prices and wishlist as a CSV, or save a full backup with pictures and history."
         }
       ]
     },
