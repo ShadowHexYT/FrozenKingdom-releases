@@ -941,15 +941,15 @@
       "features": [
         {
           "title": "Practice what you forget",
-          "text": "Start with a placement check or lesson one. Each of five courses has 128 lessons. Daily practice revisits mistakes and focuses on the skills that need work."
+          "text": "Start with a placement check or lesson one. Each course has 144 lessons, seven milestones, and 12 short stories. Get a specific clue when you miss a lesson question."
         },
         {
-          "title": "Speak in your own words",
-          "text": "Try 35 built-in situations and 15 short stories. Practice your own topics with an optional local AI model. Hear replies on demand and switch roles to try lines from memory."
+          "title": "Practice a call",
+          "text": "Talk to an animated partner in 35 built-in situations and 20 speaking challenges. Hide captions, ask for a repeat, and switch roles. Open topics use optional local AI."
         },
         {
           "title": "Remember a line through a song",
-          "text": "Choose from 32 songs by eight groups for original exercises. Loop a moment from your own song or video, hide the captions, and save the line for listening practice."
+          "text": "Pick a song by one of eight groups and use its new word in an offline practice call. Each course has 32 song lessons. Loop and save lines from your own clips."
         },
         {
           "title": "Explore five destinations",
@@ -962,7 +962,7 @@
         "name": "Haru",
         "type": "app",
         "author": "Hunter",
-        "description": "Speak Korean, Japanese, Mandarin, Taiwan Mandarin, or Vietnamese in everyday scenes. Try songs, stories, and open conversation on your PC.",
+        "description": "Learn Korean, Japanese, Mandarin, Taiwan Mandarin, or Vietnamese with an animated conversation partner, short stories, song lessons, and travel guides.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
