@@ -940,20 +940,20 @@
       "category": "Apps",
       "features": [
         {
-          "title": "Learn Hangul step by step",
-          "text": "Trace all 40 letters, hear final sounds, and build sentences. Follow 128 lessons across eight stages with a check after every chapter."
+          "title": "Learn Korean and Japanese",
+          "text": "Follow 128 lessons in each language. Trace Hangul, kana, and starter kanji. Switch courses and pick up where you left off."
         },
         {
           "title": "Practice with songs and scenes",
-          "text": "Hear native Korean recordings, practice with drama scenes, or open your own songs and captions. Loop a passage and fill in a missing block."
+          "text": "Use 32 songs by eight groups to remember words and sentences. Try a drama scene or a Japanese skit, or loop a line from your own file."
         },
         {
           "title": "Explore Korea and Japan",
           "text": "Browse PC cafés, arcades, markets, landmarks, and day trips. Each field guide includes a local phrase, a map, and ideas for what to try."
         },
         {
-          "title": "Speak Korean offline",
-          "text": "Repeat a line, read aloud, recall Korean from English, or take a role at a café. Compare your words on your PC and revisit the ones you missed."
+          "title": "Speak both languages offline",
+          "text": "Repeat a line, recall it from English, or take a role at a PC café or an arcade. Compare your words on your PC and revisit the ones you missed."
         }
       ],
       "manifest": {
@@ -962,7 +962,7 @@
         "name": "Haru",
         "type": "app",
         "author": "Hunter",
-        "description": "Learn Hangul in 128 lessons, speak Korean offline, study songs and scenes, and explore Korea and Japan.",
+        "description": "Learn Korean and Japanese in 256 lessons. Practice with favorite songs, speak offline, and explore both countries.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -970,6 +970,7 @@
         "detectName": "Haru",
         "tags": [
           "Korean",
+          "Japanese",
           "Travel"
         ],
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/haru.png"
