@@ -584,7 +584,7 @@
         "name": "PocketIdol",
         "type": "app",
         "author": "Hunter",
-        "description": "Scan K-pop photocards, albums and lightsticks with a webcam or iPhone Safari over private Wi-Fi. Track copies, compare asking prices and chart your collection.",
+        "description": "Scan K-pop photocards, albums and lightsticks with a webcam or iPhone Safari. Organize binders, track incoming orders and compare prices across your collection.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -597,20 +597,20 @@
       },
       "features": [
         {
-          "title": "Scan with iPhone",
-          "text": "Pair Safari over private Wi-Fi after local certificate setup. Review each match and save it to the PC without an Apple developer account."
+          "title": "Scan a stack",
+          "text": "Pair Safari over private Wi-Fi with a local certificate. Compare each scan with the PC match before adding it."
         },
         {
-          "title": "Inspect a print",
-          "text": "Enlarge card photos, browse neighboring prints, add copies and update your wishlist."
+          "title": "Organize your prints",
+          "text": "Browse member progress, flip cards, save filters and drag copies into empty binder pockets."
         },
         {
-          "title": "Compare prices",
-          "text": "Search eight stores for an item or check up to 20 prints across three stores. Track confirmed offers and refresh on demand."
+          "title": "Check collection value",
+          "text": "Refresh tracked offers on demand, review new matches and see price changes and confidence."
         },
         {
-          "title": "Follow your collection",
-          "text": "Chart value and copy history, find binder locations, print checklists and export backups."
+          "title": "Track trades and orders",
+          "text": "Record incoming mail, share wishlist pictures and see profit after purchase costs, shipping and fees."
         }
       ]
     },
