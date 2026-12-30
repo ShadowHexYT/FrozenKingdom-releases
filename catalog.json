@@ -902,7 +902,7 @@
         "id": "waypoint",
         "name": "Waypoint",
         "type": "app",
-        "description": "Plan trips from one home screen, follow each stop in Travel Mode, and keep a private photo journal.",
+        "description": "Build a day-by-day itinerary from your favorite places, follow your route, and keep a private photo journal.",
         "author": "Hunter",
         "asset": "_x64-setup.exe",
         "installArgs": [
@@ -917,20 +917,20 @@
       },
       "features": [
         {
-          "title": "Start with My trips",
-          "text": "Set your travel defaults, take a guided tour, and open your itinerary from one home screen. A checklist guides you through your first trip."
+          "title": "Preview your trip",
+          "text": "Choose a city and dates, describe what you like, and pick your must-sees. Review each day before saving."
         },
         {
-          "title": "Plan and follow your route",
-          "text": "Describe a day, find places, and adjust the route for delays. Find bookings and costs in Trip tools. Practice in the Vegas simulator."
+          "title": "Find places offline",
+          "text": "Search a built-in guide to cities, sights, restaurants, and hotels. Add a place by hand or search online for more options."
         },
         {
-          "title": "Keep a private journal",
-          "text": "Open Memories to see your photos, visits, ratings, and scrapbook. Choose exactly what to share with friends."
+          "title": "Plan around reservations",
+          "text": "Fill open time without moving existing stops. Follow your route in Travel Mode and adjust it when plans change."
         },
         {
-          "title": "Travel together",
-          "text": "On a server you choose, invite friends, vote on stops, split expenses, and share your location temporarily."
+          "title": "Share a trip, keep a private journal",
+          "text": "Plan with friends on a server you choose. Keep your notes, ratings, and photos private until you share them."
         }
       ]
     },
