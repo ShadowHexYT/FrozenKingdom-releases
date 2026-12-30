@@ -379,7 +379,7 @@
         "name": "Readout",
         "type": "app",
         "author": "Hunter",
-        "description": "Read game dialogue, subtitles and menus aloud. Translate live streams into English voice and captions, then search saved lines in either language.",
+        "description": "Read game dialogue and chat aloud, follow captions, or translate a stream into English. Use Studio to set up a game, Companion on a second screen, and the quick panel while playing.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -393,20 +393,20 @@
       },
       "features": [
         {
-          "title": "Draw a box, hear it",
-          "text": "Pick any part of the screen and Readout reads the text in it aloud."
+          "title": "Choose what to read",
+          "text": "Draw a box around dialogue or select a whole display. Readout can follow new chat messages without repeating the visible log."
         },
         {
-          "title": "Reads when it changes",
-          "text": "Trigger it with a hotkey, every few seconds, or whenever the text changes."
+          "title": "Keep a profile for each game",
+          "text": "Choose character voices and skip prompts. Automatic reading pauses when you switch away from a linked game."
         },
         {
-          "title": "A profile per game",
-          "text": "Settings switch on their own when you start a game, with a voice per character."
+          "title": "Stay in the game",
+          "text": "Follow highlighted words on a second display. Press Ctrl+Shift+Q to replay a line, adjust the mix or toggle captions."
         },
         {
-          "title": "Live translation",
-          "text": "Listen in English and follow along with captions. With history enabled, search original lines and translations."
+          "title": "Follow a stream",
+          "text": "Listen to one app or your PC audio. Get English translations or captions in the original language, then copy the transcript."
         }
       ]
     },
