@@ -864,7 +864,7 @@
         "id": "wisp",
         "name": "Wisp",
         "type": "app",
-        "description": "Show where you look on your screen or stream with a Tobii Eye Tracker 5. Check accuracy in nine dots and fine-tune ultrawide displays.",
+        "description": "Follow your gaze on screen or on stream with a Tobii Eye Tracker 5. Adjust smoothing, check accuracy with nine dots and fine-tune ultrawide displays.",
         "author": "Hunter",
         "asset": "_x64-setup.exe",
         "installArgs": [
@@ -880,8 +880,8 @@
           "text": "Press Ctrl+Alt+G or click the tray icon to show or hide your gaze without interrupting your clicks."
         },
         {
-          "title": "Preview your look in Studio",
-          "text": "Try four bubble styles over a live preview, adjust smoothing and save your favorite look."
+          "title": "Adjust how the bubble follows you",
+          "text": "Preview four styles in Studio. Adjust smoothing for quick glances or steadier reading and save your favorite look."
         },
         {
           "title": "Check your setup",
