@@ -902,7 +902,7 @@
         "id": "waypoint",
         "name": "Waypoint",
         "type": "app",
-        "description": "Plan trips with friends, follow each stop in Travel Mode, and map your memories in a private scrapbook.",
+        "description": "Plan trips from one home screen, follow each stop in Travel Mode, and keep a private photo journal.",
         "author": "Hunter",
         "asset": "_x64-setup.exe",
         "installArgs": [
@@ -917,20 +917,20 @@
       },
       "features": [
         {
-          "title": "Plan around your day",
-          "text": "Describe a trip, prioritize stops, and adjust the route for delays, opening hours, or rain. Keep reservations locked."
+          "title": "Start with My trips",
+          "text": "Set your travel defaults, take a guided tour, and open your itinerary from one home screen. A checklist guides you through your first trip."
         },
         {
-          "title": "Follow the next stop",
-          "text": "See your arrival and spare time in Travel Mode. Keep tickets, packing lists, and an offline itinerary handy. Try the Vegas simulator."
+          "title": "Plan and follow your route",
+          "text": "Describe a day, find places, and adjust the route for delays. Find bookings and costs in Trip tools. Practice in the Vegas simulator."
         },
         {
-          "title": "Make a private scrapbook",
-          "text": "Map visits, photos, and ratings. Look back by trip or date and choose the memories to include in a recap."
+          "title": "Keep a private journal",
+          "text": "Open Memories to see your photos, visits, ratings, and scrapbook. Choose exactly what to share with friends."
         },
         {
           "title": "Travel together",
-          "text": "On a server you choose, vote on stops, split expenses, share photos, plan meetups, and turn on temporary location sharing."
+          "text": "On a server you choose, invite friends, vote on stops, split expenses, and share your location temporarily."
         }
       ]
     },
