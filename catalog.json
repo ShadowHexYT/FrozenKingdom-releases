@@ -266,27 +266,27 @@
         "id": "filmboy",
         "name": "Film Boy",
         "type": "website",
-        "description": "Shared movie and show watch list for the crew: ratings, trailers, Pick tonight.",
+        "description": "Track movies, shows, and games with friends. Pick up where you left off, compare ratings, and choose what to watch or play together.",
         "author": "Hunter",
-        "url": "https://clawbox.taile19f8c.ts.net:8446",
+        "url": "https://filmboy.taile19f8c.ts.net",
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/filmboy.png"
       },
       "features": [
         {
-          "title": "One shared list",
-          "text": "Movies and shows the whole crew wants to watch, in one place."
+          "title": "Up next",
+          "text": "Mark the next episode watched or log game hours right from Home."
         },
         {
-          "title": "Ratings and trailers",
-          "text": "Rate from 1 to 10 and watch trailers right on the page."
+          "title": "Shared lists",
+          "text": "Browse posters, compare scores, and vote on what to watch or play."
         },
         {
           "title": "Pick tonight",
-          "text": "Can't decide? Let it pick something everyone hasn't seen."
+          "text": "Choose who’s watching and find a movie or show that fits the group."
         },
         {
-          "title": "Games too",
-          "text": "GameBoy tracks games, your Steam library and Steam sales."
+          "title": "Play together",
+          "text": "See multiplayer games you both own and bring in your Steam library."
         }
       ]
     },
