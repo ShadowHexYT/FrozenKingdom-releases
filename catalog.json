@@ -941,11 +941,11 @@
       "features": [
         {
           "title": "Practice what you forget",
-          "text": "Start with a placement check or take lesson one. Each of five courses has 128 lessons. Review reading, listening, writing, speaking, and understanding on separate schedules."
+          "text": "Start with a placement check or lesson one. Each of five courses has 128 lessons. Daily practice revisits mistakes and focuses on the skills that need work."
         },
         {
-          "title": "Talk your way through a day",
-          "text": "Book time at a PC café or catch a train. Speak or type a reply and hear what happens next. Practice with 35 conversations, 15 short stories, and 67 human recordings. Hokkien uses self-check."
+          "title": "Speak in your own words",
+          "text": "Try 35 built-in situations and 15 short stories. Practice your own topics with an optional local AI model. Hear replies on demand and switch roles to try lines from memory."
         },
         {
           "title": "Remember a line through a song",
@@ -962,7 +962,7 @@
         "name": "Haru",
         "type": "app",
         "author": "Hunter",
-        "description": "Learn Korean, Japanese, Mandarin, Taiwan Mandarin, and Vietnamese through conversations, songs, and stories. Practice speaking offline.",
+        "description": "Speak Korean, Japanese, Mandarin, Taiwan Mandarin, or Vietnamese in everyday scenes. Try songs, stories, and open conversation on your PC.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
