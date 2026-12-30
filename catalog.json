@@ -933,6 +933,47 @@
           "text": "Invite friends to edit a trip on a server you choose. Compare estimates and bookings, and share only the journal items you select."
         }
       ]
+    },
+    {
+      "id": "haru",
+      "releasesRepo": "ShadowHexYT/Haru-releases",
+      "category": "Apps",
+      "features": [
+        {
+          "title": "Build your first Korean words",
+          "text": "Follow 40 lessons from the first vowels to everyday sentences. Break down a syllable, trace it, then put it back together."
+        },
+        {
+          "title": "Catch a line by ear",
+          "text": "Hear native Korean recordings, practice with drama scenes, or open your own songs and captions. Loop a passage and fill in a missing block."
+        },
+        {
+          "title": "Explore Korea and Japan",
+          "text": "Browse PC cafés, arcades, markets, landmarks, and day trips. Each field guide includes a local phrase, a map, and ideas for what to try."
+        },
+        {
+          "title": "Remember what you learn",
+          "text": "Save lines and places, keep private notes, and review words when they come due. Export your progress to move to another PC."
+        }
+      ],
+      "manifest": {
+        "schema": 1,
+        "id": "haru",
+        "name": "Haru",
+        "type": "app",
+        "author": "Hunter",
+        "description": "Learn Hangul through everyday Korean, songs and scenes, and explore Korea and Japan.",
+        "asset": "_x64-setup.exe",
+        "installArgs": [
+          "/S"
+        ],
+        "detectName": "Haru",
+        "tags": [
+          "Korean",
+          "Travel"
+        ],
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/haru.png"
+      }
     }
   ]
 }
