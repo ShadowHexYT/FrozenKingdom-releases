@@ -940,11 +940,11 @@
       "category": "Apps",
       "features": [
         {
-          "title": "Build your first Korean words",
-          "text": "Follow 40 lessons from the first vowels to everyday sentences. Break down a syllable, trace it, then put it back together."
+          "title": "Learn Hangul step by step",
+          "text": "Trace all 40 letters, hear final sounds, and build sentences. Follow 128 lessons across eight stages with a check after every chapter."
         },
         {
-          "title": "Catch a line by ear",
+          "title": "Practice with songs and scenes",
           "text": "Hear native Korean recordings, practice with drama scenes, or open your own songs and captions. Loop a passage and fill in a missing block."
         },
         {
@@ -952,8 +952,8 @@
           "text": "Browse PC cafés, arcades, markets, landmarks, and day trips. Each field guide includes a local phrase, a map, and ideas for what to try."
         },
         {
-          "title": "Remember what you learn",
-          "text": "Save lines and places, keep private notes, and review words when they come due. Export your progress to move to another PC."
+          "title": "Speak Korean offline",
+          "text": "Repeat a line, read aloud, recall Korean from English, or take a role at a café. Compare your words on your PC and revisit the ones you missed."
         }
       ],
       "manifest": {
@@ -962,7 +962,7 @@
         "name": "Haru",
         "type": "app",
         "author": "Hunter",
-        "description": "Learn Hangul through everyday Korean, songs and scenes, and explore Korea and Japan.",
+        "description": "Learn Hangul in 128 lessons, speak Korean offline, study songs and scenes, and explore Korea and Japan.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
