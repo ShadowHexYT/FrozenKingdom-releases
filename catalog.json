@@ -902,7 +902,7 @@
         "id": "waypoint",
         "name": "Waypoint",
         "type": "app",
-        "description": "Turn a destination and trip length into a daily itinerary. Get ideas based on your picks and keep a private photo journal along the way.",
+        "description": "Build a daily travel schedule from a destination and trip length. Read place guides, see travel and free time, and keep a private photo journal.",
         "author": "Hunter",
         "asset": "_x64-setup.exe",
         "installArgs": [
@@ -917,20 +917,20 @@
       },
       "features": [
         {
-          "title": "Start with one sentence",
-          "text": "Try “Lisbon for a week with art and seafood.” Waypoint builds a day-by-day route with time for meals and travel."
+          "title": "Build a trip in one sentence",
+          "text": "Enter a destination, trip length and interests. Review the draft, keep your favorites or try a different plan for a day."
         },
         {
-          "title": "Find places you’ll like",
-          "text": "Browse worldwide guide picks. Keep a favorite, then see related places and nearby ideas for the rest of your trip."
+          "title": "Read before you choose",
+          "text": "See what to explore or order in guides for restaurants, landmarks and more. Browse offline and open the source for more information."
         },
         {
-          "title": "Make the itinerary yours",
-          "text": "Review the week, swap a stop or try another plan for one day. Your picks, edits and reservations stay in place."
+          "title": "Follow your schedule",
+          "text": "See when each visit starts and ends, how long the trip to the next stop takes and where you have free time."
         },
         {
-          "title": "Remember a detour",
-          "text": "Rate an unexpected stop, add photos and write a private memory. Your shared itinerary stays the same."
+          "title": "Remember the unexpected",
+          "text": "Add a rating, a note and photos to your private journal without changing the shared itinerary."
         }
       ]
     },
