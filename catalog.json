@@ -379,7 +379,7 @@
         "name": "Readout",
         "type": "app",
         "author": "Hunter",
-        "description": "Read game dialogue and chat aloud, follow captions, or translate a stream into English. Use Studio to set up a game, Companion on a second screen, and the quick panel while playing.",
+        "description": "Hear game dialogue and chat in eight local voices, follow captions or translate a stream into English. Use Studio to set up a game and Companion on a second screen.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -398,7 +398,7 @@
         },
         {
           "title": "Keep a profile for each game",
-          "text": "Choose character voices and skip prompts. Automatic reading pauses when you switch away from a linked game."
+          "text": "Choose from eight local voices shared with Mimir. Assign one to each character and skip prompts you hear often."
         },
         {
           "title": "Stay in the game",
@@ -824,7 +824,7 @@
         "name": "Mimir",
         "type": "app",
         "author": "Hunter",
-        "description": "Ask Claude or ChatGPT without leaving your game. Hear the answer or place the card anywhere on your screen, then follow up by voice or text.",
+        "description": "Ask Claude or ChatGPT without leaving your game. Hear replies in one of eight local voices, place the answer card anywhere and follow up by voice or text.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -851,7 +851,7 @@
         },
         {
           "title": "Claude or ChatGPT",
-          "text": "Use your existing accounts. Choose a voice for each assistant or let Mimir pick who answers."
+          "text": "Use your existing accounts. Preview eight local voices and choose one for each assistant. Readout shares the same downloads."
         }
       ]
     },
