@@ -1007,6 +1007,39 @@
           "text": "Check what one person will receive before you seal the file. Give the unlock phrase to a trusted keeper separately."
         }
       ]
+    },
+    {
+      "id": "memora",
+      "releasesRepo": "ShadowHexYT/Memora-releases",
+      "category": "Apps",
+      "manifest": {
+        "schema": 1,
+        "id": "memora",
+        "name": "Memora",
+        "type": "website",
+        "description": "Keep a journal for each person in your life and see how friends and family connect. iOS 17+ prerelease. The iPhone download requires signing.",
+        "author": "Hunter",
+        "url": "https://github.com/ShadowHexYT/Memora-releases/releases",
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/memora.png"
+      },
+      "features": [
+        {
+          "title": "Pocket journal",
+          "text": "Start with a daily prompt, open a recent page, or tap the red seal to write about the person in front of you."
+        },
+        {
+          "title": "A page for each person",
+          "text": "Keep a coffee order, a favorite movie, a photo, a saved text, or a voice clip with the person it belongs to."
+        },
+        {
+          "title": "Family atlas",
+          "text": "See how friends and family connect. Review a suggested link, correct it, or dismiss it."
+        },
+        {
+          "title": "Moments",
+          "text": "Revisit memories and see whose birthday or anniversary is coming up."
+        }
+      ]
     }
   ]
 }
