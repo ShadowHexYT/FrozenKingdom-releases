@@ -892,6 +892,47 @@
           "text": "Share Wisp Stream View to show the selected screen and gaze bubble. Stop stream view from the tray."
         }
       ]
+    },
+    {
+      "id": "waypoint",
+      "releasesRepo": "ShadowHexYT/Waypoint-releases",
+      "category": "Apps",
+      "manifest": {
+        "schema": 1,
+        "id": "waypoint",
+        "name": "Waypoint",
+        "type": "app",
+        "description": "Plan trips together, compare costs, and remember the places you visit.",
+        "author": "Hunter",
+        "asset": "_x64-setup.exe",
+        "installArgs": [
+          "/S"
+        ],
+        "detectName": "Waypoint",
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/waypoint.png",
+        "tags": [
+          "Travel",
+          "Planning"
+        ]
+      },
+      "features": [
+        {
+          "title": "Plan a day your way",
+          "text": "Describe your trip, choose suggestions one by one, or add your own stops. Keep reservation times locked when you adjust the route."
+        },
+        {
+          "title": "Follow the route",
+          "text": "See the next stop on the map, open directions, or switch to a calendar of every trip and visit."
+        },
+        {
+          "title": "Keep a private photo journal",
+          "text": "Save notes, ratings, and photos with each visit. Look back at places you loved and find new stops nearby."
+        },
+        {
+          "title": "Plan together",
+          "text": "Invite friends to edit a trip on a server you choose. Compare estimates and bookings, and share only the journal items you select."
+        }
+      ]
     }
   ]
 }
