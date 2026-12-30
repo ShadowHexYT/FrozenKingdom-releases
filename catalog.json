@@ -941,7 +941,7 @@
       "features": [
         {
           "title": "Learn Korean and Japanese",
-          "text": "Follow 128 lessons in each language. Trace Hangul, kana, and starter kanji. Switch courses and pick up where you left off."
+          "text": "Choose a light or dark theme for all 256 lessons. Trace Hangul, kana, and kanji, then build words and sentences from memory in chapter checks."
         },
         {
           "title": "Practice with songs and scenes",
@@ -953,7 +953,7 @@
         },
         {
           "title": "Speak both languages offline",
-          "text": "Repeat a line, recall it from English, or take a role at a PC café or an arcade. Compare your words on your PC and revisit the ones you missed."
+          "text": "Take a role at a PC café or an arcade. Compare the transcript with the model, listen to your recording, and practice difficult lines again."
         }
       ],
       "manifest": {
@@ -962,7 +962,7 @@
         "name": "Haru",
         "type": "app",
         "author": "Hunter",
-        "description": "Learn Korean and Japanese in 256 lessons. Practice with favorite songs, speak offline, and explore both countries.",
+        "description": "Study Korean and Japanese in light or dark mode. Build sentences, practice with songs, speak offline, and explore both countries.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
