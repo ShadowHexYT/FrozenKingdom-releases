@@ -902,7 +902,7 @@
         "id": "waypoint",
         "name": "Waypoint",
         "type": "app",
-        "description": "See your day on a map, find stops that fit, and catch tight connections before you go. Save memories in a private photo journal.",
+        "description": "Turn a destination and trip length into a daily itinerary. Get ideas based on your picks and keep a private photo journal along the way.",
         "author": "Hunter",
         "asset": "_x64-setup.exe",
         "installArgs": [
@@ -917,20 +917,20 @@
       },
       "features": [
         {
-          "title": "Follow your route",
-          "text": "Open any day with numbered stops, time between places, and a map. Seoul and the Las Vegas Strip have offline street maps."
+          "title": "Start with one sentence",
+          "text": "Try “Lisbon for a week with art and seafood.” Waypoint builds a day-by-day route with time for meals and travel."
         },
         {
-          "title": "Pick up where you left off",
-          "text": "Drafts stay on this device. Set arrival and departure hours, swap a stop, or undo a change before saving."
+          "title": "Find places you’ll like",
+          "text": "Browse worldwide guide picks. Keep a favorite, then see related places and nearby ideas for the rest of your trip."
         },
         {
-          "title": "Find places that fit",
-          "text": "Search the guide, bookmark places, and use Fit my day to see what works around your plans and travel time."
+          "title": "Make the itinerary yours",
+          "text": "Review the week, swap a stop or try another plan for one day. Your picks, edits and reservations stay in place."
         },
         {
-          "title": "Check your trip",
-          "text": "Review short transfers, venue hours, and private reservations. See the proposed time before moving a stop."
+          "title": "Remember a detour",
+          "text": "Rate an unexpected stop, add photos and write a private memory. Your shared itinerary stays the same."
         }
       ]
     },
