@@ -584,7 +584,7 @@
         "name": "PocketIdol",
         "type": "app",
         "author": "Hunter",
-        "description": "Scan K-pop photocards, albums and lightsticks from your PC or paired iPhone. Track prices and export your inventory and wishlist.",
+        "description": "Scan K-pop photocards, albums and lightsticks on Windows or a paired iPhone. Track prices, find each copy in your binders and see which cards you still need.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -597,20 +597,20 @@
       },
       "features": [
         {
-          "title": "Cards, albums and lightsticks",
-          "text": "Track every copy, check off lightstick versions by group and see which photocards you still need."
-        },
-        {
           "title": "Live scan",
-          "text": "Scan on Windows or pair PocketIdol for iPhone 0.5.0 on your home network. Confirm each phone scan to save it on the PC."
+          "text": "Review cards on Windows or pair PocketIdol 0.9.0 for iPhone on your home network. Save each confirmed copy to the PC and undo a recent scan."
         },
         {
-          "title": "Inventory prices",
-          "text": "Compare what you paid with your own values, past sales and store asking prices. Refresh tracked listings when you want."
+          "title": "Binders and checklists",
+          "text": "Find each copy by binder, page and pocket. Check missing cards by album or member and keep track of lightstick versions by group."
         },
         {
-          "title": "Export and backup",
-          "text": "Export your inventory, prices and wishlist as a CSV, or save a full backup with pictures and history."
+          "title": "Prices and purchases",
+          "text": "See price history, compare what you paid with current estimates and check the value of duplicates. Refresh store listings on demand."
+        },
+        {
+          "title": "Exports and backups",
+          "text": "Export your inventory and wishlist or a spreadsheet of individual purchases. Save full backups with pictures and turn on optional daily backups."
         }
       ]
     },
