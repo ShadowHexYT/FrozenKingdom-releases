@@ -940,16 +940,16 @@
       "category": "Apps",
       "features": [
         {
-          "title": "Choose a course",
-          "text": "Start with Korean, Japanese, Mandarin, Taiwan Mandarin, or Vietnamese. Each path has 128 lessons and remembers your place. Taiwan also introduces Hokkien."
+          "title": "Practice what you forget",
+          "text": "Start with a placement check or take lesson one. Each of five courses has 128 lessons. Review reading, listening, writing, speaking, and understanding on separate schedules."
         },
         {
-          "title": "Listen and speak offline",
-          "text": "Press Listen to hear a recording or a built-in voice. Take a role, record your reply, and listen back. Hokkien uses recorded words and self-check."
+          "title": "Talk your way through a day",
+          "text": "Book time at a PC café or catch a train. Speak or type a reply and hear what happens next. Practice with 35 conversations, 15 short stories, and 67 human recordings. Hokkien uses self-check."
         },
         {
-          "title": "Remember a phrase through a song",
-          "text": "Pick from 32 songs by eight groups. Build an original sentence around a word you remember, or practice a scene with your own media and captions."
+          "title": "Remember a line through a song",
+          "text": "Choose from 32 songs by eight groups for original exercises. Loop a moment from your own song or video, hide the captions, and save the line for listening practice."
         },
         {
           "title": "Explore five destinations",
@@ -962,7 +962,7 @@
         "name": "Haru",
         "type": "app",
         "author": "Hunter",
-        "description": "Learn Korean, Japanese, Mandarin, Taiwan Mandarin, and Vietnamese. Practice with offline voices, songs, and travel guides.",
+        "description": "Learn Korean, Japanese, Mandarin, Taiwan Mandarin, and Vietnamese through conversations, songs, and stories. Practice speaking offline.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
