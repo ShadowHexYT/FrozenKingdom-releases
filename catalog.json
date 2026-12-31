@@ -864,7 +864,7 @@
         "id": "wisp",
         "name": "Wisp",
         "type": "app",
-        "description": "A smooth gaze bubble for your Tobii Eye Tracker 5, on screen or on stream. Check accuracy with nine dots and fine-tune ultrawide displays.",
+        "description": "Show where you look with a smooth Tobii Eye Tracker 5 bubble on screen or on stream. Check accuracy with nine dots and fine-tune ultrawides with faster results.",
         "author": "Hunter",
         "asset": "_x64-setup.exe",
         "installArgs": [
@@ -889,7 +889,7 @@
         },
         {
           "title": "Show viewers where you look",
-          "text": "Share Wisp Stream View to show the selected screen and gaze bubble. Stop stream view from the tray."
+          "text": "Share Wisp Stream View to show your selected screen and gaze bubble. If a frame transfer stalls, Wisp clears the picture and retries on that screen."
         }
       ]
     },
