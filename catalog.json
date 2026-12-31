@@ -864,7 +864,7 @@
         "id": "wisp",
         "name": "Wisp",
         "type": "app",
-        "description": "Follow your gaze on screen or on stream with a Tobii Eye Tracker 5. Adjust smoothing, check accuracy with nine dots and fine-tune ultrawide displays.",
+        "description": "A smooth gaze bubble for your Tobii Eye Tracker 5, on screen or on stream. Check accuracy with nine dots and fine-tune ultrawide displays.",
         "author": "Hunter",
         "asset": "_x64-setup.exe",
         "installArgs": [
@@ -881,7 +881,7 @@
         },
         {
           "title": "Adjust how the bubble follows you",
-          "text": "Preview four styles in Studio. Adjust smoothing for quick glances or steadier reading and save your favorite look."
+          "text": "Choose from four styles in Studio. Adjust smoothing for a quicker response or gentler movement without recalibrating."
         },
         {
           "title": "Check your setup",
