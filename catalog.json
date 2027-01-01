@@ -584,7 +584,7 @@
         "name": "PocketIdol",
         "type": "app",
         "author": "Hunter",
-        "description": "Scan K-pop photocards, albums, vinyl, lightsticks and Season’s Greetings with a PC camera or iPhone. Browse your collection and compare saved prices side by side.",
+        "description": "Scan K-pop photocards, albums, vinyl, lightsticks and Season’s Greetings with a PC camera or iPhone. See recent additions, finish sets and track prices in one library.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -605,8 +605,8 @@
           "text": "Scan a barcode or compare a product photo with local references. Confirm the model, edition or pressing before adding it."
         },
         {
-          "title": "See what you own",
-          "text": "Search a full-width list of your collection. Choose a row for a large photo, price and copy count. Keep filters and sorting in one menu."
+          "title": "Build your collection",
+          "text": "Open recent photos, look up a release or find a lightstick. Choose a set to see missing prints and add them to your wishlist. Keep binders and trade lists in the sidebar."
         },
         {
           "title": "Compare prices",
