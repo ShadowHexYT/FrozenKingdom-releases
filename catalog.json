@@ -824,7 +824,7 @@
         "name": "Mimir",
         "type": "app",
         "author": "Hunter",
-        "description": "Ask Claude or ChatGPT over your game, circle items on screen or save notes by voice. Ask about your lists and Mimir reads matching entries on this PC.",
+        "description": "Ask Claude, ChatGPT, Gemini, Grok, Meta AI or a local model over your game. Hear answers, circle items on screen and keep notes by voice.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -854,8 +854,8 @@
           "text": "Say “Remember that…” to save a note, ask about your Fallout 76 list or pin a copy over your game. Set a timer by name."
         },
         {
-          "title": "Claude or ChatGPT",
-          "text": "Use your existing accounts. Preview eight local voices and choose one for each assistant. Readout shares the same downloads."
+          "title": "Choose your assistant",
+          "text": "Use Claude or ChatGPT, connect Gemini, Grok or Meta AI with an API key, or choose a model running on your PC. Pick from eight local voices."
         }
       ]
     },
