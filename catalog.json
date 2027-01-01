@@ -824,7 +824,7 @@
         "name": "Mimir",
         "type": "app",
         "author": "Hunter",
-        "description": "Ask Claude or ChatGPT without leaving your game. Have Mimir circle an item on screen, read a web image or mark a map. Draw live with Shift+F2.",
+        "description": "Ask Claude or ChatGPT over your game. Interrupt an answer, ask a follow-up, or have Mimir circle an item on screen or on a web map. Draw live with Shift+F2.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -839,11 +839,11 @@
       "features": [
         {
           "title": "Hands-free standby",
-          "text": "Choose a key or wake phrase on Everyday. Search settings with Ctrl+K. The larger speech models unload after one minute of idle wake listening."
+          "text": "Pick a shortcut or wake phrase on Everyday. Mimir reconnects after sleep. Say “Open my microphone settings” to jump to the control."
         },
         {
           "title": "Answers over your game",
-          "text": "Ask for a photo, have your assistant read a web image or mark a map, then follow up within a minute. Pictures stay out of Recent."
+          "text": "Ask for a photo, read a web image or mark a map. Interrupt a reply, say “Make that shorter,” or follow up within a minute."
         },
         {
           "title": "Draw on screen",
@@ -851,7 +851,7 @@
         },
         {
           "title": "Pins and timers",
-          "text": "Track timers, jump to pinned lists and check off items in the quick panel without leaving your game."
+          "text": "Name a timer, ask how much time is left or cancel it by name. Check off items in pinned lists from the quick panel."
         },
         {
           "title": "Claude or ChatGPT",
