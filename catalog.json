@@ -902,7 +902,7 @@
         "id": "waypoint",
         "name": "Waypoint",
         "type": "app",
-        "description": "Build a daily travel schedule from a destination and trip length. Read place guides, see travel and free time, and keep a private photo journal.",
+        "description": "Describe a trip and get a day-by-day itinerary. Explore local guides, compare changes, follow your route and save private photos and memories.",
         "author": "Hunter",
         "asset": "_x64-setup.exe",
         "installArgs": [
@@ -917,20 +917,20 @@
       },
       "features": [
         {
-          "title": "Build a trip in one sentence",
-          "text": "Enter a destination, trip length and interests. Review the draft, keep your favorites or try a different plan for a day."
+          "title": "Start with one sentence",
+          "text": "Describe where and when you’re going, what you love and what to skip. Get a timed plan for each day with meals and travel time."
         },
         {
-          "title": "Read before you choose",
-          "text": "See what to explore or order in guides for restaurants, landmarks and more. Browse offline and open the source for more information."
+          "title": "Find more places you like",
+          "text": "Read offline guides, see photos and look up local names. Pick a favorite to get related ideas and see where they fit."
         },
         {
-          "title": "Follow your schedule",
-          "text": "See when each visit starts and ends, how long the trip to the next stop takes and where you have free time."
+          "title": "Change a day with confidence",
+          "text": "Preview a swap, fill open time or replan one day. Compare the stops and travel times while keeping your reservations and visits in place."
         },
         {
-          "title": "Remember the unexpected",
-          "text": "Add a rating, a note and photos to your private journal without changing the shared itinerary."
+          "title": "Follow the day as it happens",
+          "text": "Check in, see when to leave and get directions to your next stop. Save a spontaneous visit with a private rating, note and photos."
         }
       ]
     },
