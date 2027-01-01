@@ -1075,19 +1075,19 @@
       "features": [
         {
           "title": "My desk",
-          "text": "See connected devices together. Open a side panel for details while your other controls stay in view."
+          "text": "Find connected devices and open their settings in a side panel. See driver details and setup help for matched hardware."
         },
         {
           "title": "Mouse and keyboard",
-          "text": "Adjust Windows input settings, sensor DPI on supported DeathAdders, and the active Wooting 80HE profile."
+          "text": "Adjust Windows input settings, read compatible Razer and Logitech sensors, switch Wooting profiles and control supported VIA lighting."
         },
         {
           "title": "Mixers and cameras",
-          "text": "Manage Windows audio, send RØDECaster Duo MIDI commands, or connect GoXLR Utility. Start a camera preview when you need it."
+          "text": "Manage Windows audio, send RØDECaster MIDI commands or connect GoXLR Utility. Preview your camera and adjust supported image controls."
         },
         {
           "title": "Local profiles",
-          "text": "Save selected settings, review changes before applying them, and undo confirmed changes."
+          "text": "Save a setup, compare it with connected devices and choose what to apply. Undo the last confirmed changes."
         }
       ]
     },
