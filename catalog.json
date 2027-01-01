@@ -824,7 +824,7 @@
         "name": "Mimir",
         "type": "app",
         "author": "Hunter",
-        "description": "Ask Claude or ChatGPT over your game, follow up by voice, or circle an item on screen or on a web map. Say “Test the ring” to check the overlay without sharing your screen.",
+        "description": "Ask Claude or ChatGPT over your game, circle items on screen or save notes by voice. Ask about your lists and Mimir reads matching entries on this PC.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -850,8 +850,8 @@
           "text": "Draw live with Shift+F2 or say “Test the ring” to mark your pointer locally. Asking Mimir to locate an item on screen shares one still with your assistant."
         },
         {
-          "title": "Pins and timers",
-          "text": "Name a timer, ask how much time is left or cancel it by name. Check off items in pinned lists from the quick panel."
+          "title": "Memories, pins and timers",
+          "text": "Say “Remember that…” to save a note, ask about your Fallout 76 list or pin a copy over your game. Set a timer by name."
         },
         {
           "title": "Claude or ChatGPT",
