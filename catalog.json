@@ -1090,6 +1090,44 @@
           "text": "Save selected settings, review changes before applying them, and undo confirmed changes."
         }
       ]
+    },
+    {
+      "id": "daybreak",
+      "releasesRepo": "ShadowHexYT/Daybreak-releases",
+      "category": "Apps",
+      "manifest": {
+        "schema": 1,
+        "id": "daybreak",
+        "name": "Daybreak",
+        "type": "app",
+        "description": "Play videos, music, folders, and direct streams on Windows and Mac. Resume where you left off and adjust sound, picture, and subtitles while you watch.",
+        "author": "Hunter",
+        "category": "Apps",
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/main/icons/daybreak.png",
+        "asset": "_x64-setup.exe",
+        "installArgs": [
+          "/S"
+        ],
+        "detectName": "Daybreak"
+      },
+      "features": [
+        {
+          "title": "Pick up where you left off",
+          "text": "Return to a recent video or song with a local preview, saved position, and a choice to resume or start over."
+        },
+        {
+          "title": "Build a play queue",
+          "text": "Open files, a folder, or a direct stream. Add more while you watch and move items into the order you want."
+        },
+        {
+          "title": "Tune the sound",
+          "text": "Choose your audio track and speakers, adjust ten equalizer bands, bring voices forward, or soften loud peaks at night."
+        },
+        {
+          "title": "Keep the picture in view",
+          "text": "Adjust subtitles, timing, speed, framing, and color beside the video. Switch to a floating window for video or compact music controls."
+        }
+      ]
     }
   ]
 }
