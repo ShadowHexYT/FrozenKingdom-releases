@@ -824,7 +824,7 @@
         "name": "Mimir",
         "type": "app",
         "author": "Hunter",
-        "description": "Ask Claude or ChatGPT without leaving your game. Hear replies in one of eight local voices and see real photos, game items and sources on the answer card.",
+        "description": "Ask Claude or ChatGPT without leaving your game. Hear answers, see real photos and draw on your screen. Ask Mimir to circle a button or item for you.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -844,6 +844,10 @@
         {
           "title": "Answers over your game",
           "text": "Place the card anywhere. Ask for a game item picture or labeled group photos, correct a question by voice and follow up within a minute."
+        },
+        {
+          "title": "Draw on screen",
+          "text": "Press Shift+F2 to draw over a live app without taking a screenshot. With screen access on, ask Mimir to point something out with a five-second gold ring."
         },
         {
           "title": "Pins and timers",
