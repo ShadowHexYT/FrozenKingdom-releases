@@ -189,7 +189,7 @@
         "name": "CatchUp",
         "type": "app",
         "author": "Hunter",
-        "description": "A K-pop variety tracker: every show, MV, stage and appearance from the groups you follow, a built-in player that remembers what you watched, news, comeback countdowns and Encore Awards.",
+        "description": "Follow K-pop groups on YouTube with CatchUp for Windows and Apple silicon Macs. Find new episodes, guest appearances, MVs and stages, resume watching, and save favorites, journal notes, clips and moments.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
