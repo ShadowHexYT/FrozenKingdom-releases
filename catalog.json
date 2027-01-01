@@ -584,7 +584,7 @@
         "name": "PocketIdol",
         "type": "app",
         "author": "Hunter",
-        "description": "Scan K-pop photocards, albums, vinyl, lightsticks and merch from your PC or iPhone. Review matches, organize binder pockets and track prices and collection value.",
+        "description": "Scan K-pop photocards, albums, vinyl, lightsticks and Season’s Greetings with a PC or iPhone. Browse your collection, file copies in binders and compare prices.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -598,19 +598,19 @@
       "features": [
         {
           "title": "Scan a stack",
-          "text": "Scan with a PC camera or iPhone Safari. Choose a match in the live feed to add, skip or undo a copy beside the preview."
+          "text": "Use a webcam or iPhone Safari. Follow new matches or pin a photo while you scan. Review similar prints on your PC, even after a disconnect."
         },
         {
           "title": "Find the right edition",
-          "text": "Scan a barcode or compare a product photo with local references. Confirm the model, edition or pressing before adding it."
+          "text": "Read a barcode or compare a product photo with your library. Confirm the album version, vinyl pressing, lightstick model or box before saving."
         },
         {
-          "title": "Build your collection",
-          "text": "Open recent photos, look up a release or find a lightstick. Choose a set to see missing prints and add them to your wishlist. Keep binders and trade lists in the sidebar."
+          "title": "Browse your collection",
+          "text": "Keep the selected photo beside the list as you browse. Check a binder pocket, manage individual copies and see which prints you still need."
         },
         {
           "title": "Compare prices",
-          "text": "See price history and how much of your collection is priced. Compare saved sales and asking prices, refresh on request and export a spreadsheet or full backup."
+          "text": "Compare dated asking prices with recorded sales. Check how much of your collection is priced, refresh on request and export a spreadsheet or backup."
         }
       ]
     },
