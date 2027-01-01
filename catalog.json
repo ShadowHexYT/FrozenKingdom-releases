@@ -1048,6 +1048,48 @@
           "text": "Revisit memories and see whose birthday or anniversary is coming up."
         }
       ]
+    },
+    {
+      "id": "junction",
+      "releasesRepo": "ShadowHexYT/Junction-releases",
+      "category": "Apps",
+      "manifest": {
+        "schema": 1,
+        "id": "junction",
+        "name": "Junction",
+        "type": "app",
+        "description": "Manage your mouse, keyboard, cameras, mixers and Stream Deck together with local profiles.",
+        "author": "Hunter",
+        "asset": "_x64-setup.exe",
+        "installArgs": [
+          "/S"
+        ],
+        "detectName": "Junction",
+        "category": "Apps",
+        "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/HEAD/icons/junction.png",
+        "tags": [
+          "Peripherals",
+          "Audio"
+        ]
+      },
+      "features": [
+        {
+          "title": "My desk",
+          "text": "See connected devices together. Open a side panel for details while your other controls stay in view."
+        },
+        {
+          "title": "Mouse and keyboard",
+          "text": "Adjust Windows input settings, sensor DPI on supported DeathAdders, and the active Wooting 80HE profile."
+        },
+        {
+          "title": "Mixers and cameras",
+          "text": "Manage Windows audio, send RØDECaster Duo MIDI commands, or connect GoXLR Utility. Start a camera preview when you need it."
+        },
+        {
+          "title": "Local profiles",
+          "text": "Save selected settings, review changes before applying them, and undo confirmed changes."
+        }
+      ]
     }
   ]
 }
