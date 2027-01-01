@@ -824,7 +824,7 @@
         "name": "Mimir",
         "type": "app",
         "author": "Hunter",
-        "description": "Ask Claude or ChatGPT without leaving your game. Hear answers, see real photos and draw on your screen. Ask Mimir to circle a button or item for you.",
+        "description": "Ask Claude or ChatGPT without leaving your game. Have Mimir circle an item on screen, read a web image or mark a map. Draw live with Shift+F2.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -839,15 +839,15 @@
       "features": [
         {
           "title": "Hands-free standby",
-          "text": "Choose a wake phrase or use a key. With wake listening on, the larger speech models unload after one idle minute."
+          "text": "Choose a key or wake phrase on Everyday. Search settings with Ctrl+K. The larger speech models unload after one minute of idle wake listening."
         },
         {
           "title": "Answers over your game",
-          "text": "Place the card anywhere. Ask for a game item picture or labeled group photos, correct a question by voice and follow up within a minute."
+          "text": "Ask for a photo, have your assistant read a web image or mark a map, then follow up within a minute. Pictures stay out of Recent."
         },
         {
           "title": "Draw on screen",
-          "text": "Press Shift+F2 to draw over a live app without taking a screenshot. With screen access on, ask Mimir to point something out with a five-second gold ring."
+          "text": "Shift+F2 lets you draw live without a screenshot. Asking Mimir to circle something on screen shares one still with your assistant for a five-second gold ring."
         },
         {
           "title": "Pins and timers",
