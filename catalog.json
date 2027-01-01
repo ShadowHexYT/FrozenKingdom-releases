@@ -584,7 +584,7 @@
         "name": "PocketIdol",
         "type": "app",
         "author": "Hunter",
-        "description": "Scan K-pop photocards, albums, vinyl, lightsticks and Season’s Greetings. Follow matches from iPhone Safari on your PC and compare saved prices with what you own.",
+        "description": "Scan K-pop photocards, albums, vinyl, lightsticks and Season’s Greetings with a PC camera or iPhone. Browse your collection and compare saved prices side by side.",
         "asset": "_x64-setup.exe",
         "installArgs": [
           "/S"
@@ -598,7 +598,7 @@
       "features": [
         {
           "title": "Scan a stack",
-          "text": "Scan with a PC camera or iPhone Safari. The iPhone feed shows matches only, keeping the last match in view while you swap cards."
+          "text": "Scan with a PC camera or iPhone Safari. Choose a match in the live feed to add, skip or undo a copy beside the preview."
         },
         {
           "title": "Find the right edition",
@@ -606,11 +606,11 @@
         },
         {
           "title": "See what you own",
-          "text": "Filter by group, item type, duplicates or wishlist. Select a row to see its photo, saved prices and copies beside the list."
+          "text": "Search a full-width list of your collection. Choose a row for a large photo, price and copy count. Keep filters and sorting in one menu."
         },
         {
           "title": "Compare prices",
-          "text": "See dated sales, asking prices and similar offers separately. Refresh when you choose and browse saved prices offline."
+          "text": "See price history and how much of your collection is priced. Compare saved sales and asking prices, refresh on request and export a spreadsheet or full backup."
         }
       ]
     },
