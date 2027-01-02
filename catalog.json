@@ -1100,7 +1100,7 @@
         "id": "daybreak",
         "name": "Daybreak",
         "type": "app",
-        "description": "Play videos, music, folders, and direct streams on Windows and Mac. Resume where you left off and adjust sound, picture, and subtitles while you watch.",
+        "description": "Play videos and music, open streams, and crop or mark up photos on Windows and Mac. Find recent files, pin favorites, and pick up where you left off.",
         "author": "Hunter",
         "category": "Apps",
         "icon": "https://raw.githubusercontent.com/ShadowHexYT/FrozenKingdom-releases/main/icons/daybreak.png",
@@ -1113,11 +1113,15 @@
       "features": [
         {
           "title": "Pick up where you left off",
-          "text": "Return to a recent video or song with a local preview, saved position, and a choice to resume or start over."
+          "text": "Search recent files by name or folder, filter by media type, and pin favorites. Previews and playback positions stay on your device."
+        },
+        {
+          "title": "Edit a photo",
+          "text": "Crop, rotate, flip, draw, highlight, or adjust light and color. Save a new PNG, JPEG, or WebP and keep the original."
         },
         {
           "title": "Build a play queue",
-          "text": "Open files, a folder, or a direct stream. Add more while you watch and move items into the order you want."
+          "text": "Add files, a folder, or a direct stream. Shuffle what comes next or repeat one item or the whole queue."
         },
         {
           "title": "Tune the sound",
@@ -1125,7 +1129,7 @@
         },
         {
           "title": "Keep the picture in view",
-          "text": "Adjust subtitles, timing, speed, framing, and color beside the video. Switch to a floating window for video or compact music controls."
+          "text": "Find matching subtitles and change text size, background, and timing. Adjust speed or framing and keep playback in a floating window."
         }
       ]
     }
